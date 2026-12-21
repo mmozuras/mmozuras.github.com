@@ -4,7 +4,7 @@ background: baby_cappuccino
 excerpt_separator: <!--more-->
 ---
 
-I think I'm generally quite bad at being in the moment. Especially when compared to my wife.
+I think I'm generally quite bad at [being in the moment](/am-i-autistic). Especially when compared to my wife.
 
 I used to notice this the most when the two of us went on vacation.
 
@@ -20,7 +20,7 @@ As you can probably imagine, there's quite a bit of figuring out what to do next
 
 (_considerably more than when you don't have one, I'd argue_)
 
-And yet, somewhat surprisingly, I think I'm actually better at being in the moment when I'm with my son.
+And yet, somewhat surprisingly, I think I'm actually better at being in the moment when I'm with [my son](/march-4).
 
 I'm not entirely sure why. Maybe the emotions I experience are simply stronger? Strong enough to occupy my mind to an extent that leaves little room for thinking about anything else.
 
