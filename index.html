@@ -36,11 +36,9 @@ selected:
   <section id="years">
     <h2>Year in review</h2>
     <div class="year-links">
-      {% for post in site.categories.post %}
-        {% assign prefix = post.title | slice: 0, 5 %}
-        {% if prefix == 'Year ' %}
-          <a href="{{ post.url }}">{{ post.title | remove_first: 'Year ' }}</a>
-        {% endif %}
+      {% assign reflections = site.categories.post | where_exp: "item", "item.reflection_year" %}
+      {% for post in reflections %}
+        <a href="{{ post.url }}">{{ post.reflection_year }}</a>
       {% endfor %}
     </div>
   </section>

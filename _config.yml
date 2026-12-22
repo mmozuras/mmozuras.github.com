@@ -7,7 +7,6 @@ author:
   name: Mindaugas Mozūras
   github: mmozuras
   speakerdeck: mmozuras
-  rss: https://feeds.feedburner.com/CodingFearlessly
 
 permalink: /:title
 exclude:

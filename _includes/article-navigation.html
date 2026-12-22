@@ -1,6 +1,5 @@
-{% assign title_prefix = page.title | slice: 0, 5 %}
-{% if title_prefix == 'Year ' %}
-  {% assign series = site.categories.post | where_exp: "item", "item.url contains '/year-'" %}
+{% if page.reflection_year %}
+  {% assign series = site.categories.post | where_exp: "item", "item.reflection_year" %}
   {% assign archive = '/#years' %}
   {% assign label = 'Year in review' %}
 {% else %}

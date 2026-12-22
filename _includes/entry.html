@@ -1,7 +1,6 @@
-{% assign prefix = include.post.title | slice: 0, 5 %}
 {% if include.post.external-url %}
   {% assign type = 'elsewhere' %}
-{% elsif prefix == 'Year ' %}
+{% elsif include.post.reflection_year %}
   {% assign type = 'years' %}
 {% else %}
   {% assign type = 'essays' %}

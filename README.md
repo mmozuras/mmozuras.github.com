@@ -28,8 +28,16 @@ Pass a previous build directory as an optional argument to check that no HTML
 pages disappeared and that the archive links match in order.
 
 The homepage shows the five latest entries automatically. Edit the ordered
-`selected` list in `index.html` to feature other posts by permalink. Posts titled
-`Year YYYY` also appear in the annual reflections section.
+`selected` list in `index.html` to feature other posts by permalink. Set `reflection_year: 2025` in a post’s
+front matter to include it in the annual reflections list, archive filter and
+year-to-year navigation.
+
+## Cover images
+
+Save the original as `assets/images/name.jpg` and set `background: name` in the
+post. On macOS, a local Jekyll build or preview uses `sips` to create a mobile
+copy in `assets/images/small/`. Commit that copy with the original. GitHub Pages
+serves these files directly and falls back to the original if no copy exists.
 
 ## License
 

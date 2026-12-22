@@ -14,9 +14,18 @@
         <a href="https://www.linkedin.com/in/mindaugasmozuras">LinkedIn</a>
         <a href="https://www.goodreads.com/user/show/36968510-mindaugas-moz-ras">Goodreads</a>
         <a href="https://letterboxd.com/mmozuras/">Letterboxd</a>
-        <a href="{{ site.author.rss }}">RSS</a>
+        <a href="{{ site.feed.path | relative_url }}">RSS</a>
       </nav>
-      {% unless page.url == "/" %}<a href="#top">Back to top ↑</a>{% endunless %}
+      <a href="#top" id="back-to-top" hidden>Back to top ↑</a>
     </footer>
+    <script>
+      const backToTop = document.getElementById('back-to-top');
+      const main = document.getElementById('main');
+      function updateBackToTop() {
+        backToTop.hidden = main.offsetHeight <= 2 * window.innerHeight;
+      }
+      new ResizeObserver(updateBackToTop).observe(main);
+      window.addEventListener('resize', updateBackToTop);
+    </script>
   </body>
 </html>
