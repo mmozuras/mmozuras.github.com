@@ -1,5 +1,6 @@
 ---
 layout: default
+title: Talks
 background: background
 ---
 
@@ -8,7 +9,7 @@ background: background
   {% for post in site.categories.talk %}
     <article class="talk">
       <a href="{{ post.url }}">
-        <span> {{ post.title }}</span>
+        <span> {{ post.title | escape_once }}</span>
         <span class="year">{{ post.date | date: "%Y" }}</span>
       </a>
     </article>
@@ -16,5 +17,5 @@ background: background
 </div>
 
 <div>
-  <h1>All of my slides can be found on <a href="//speakerdeck.com/{{ site.author.speakerdeck }}">Speakerdeck</a>.</h1>
+  <p class="slides">All of my slides can be found on <a href="https://speakerdeck.com/{{ site.author.speakerdeck }}">Speaker Deck</a>.</p>
 </div>

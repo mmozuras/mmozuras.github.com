@@ -1,6 +1,31 @@
 # Coding Fearlessly
 
-This repository contains data for my blog. It's automatically transformed by [Jekyll](//github.com/mojombo/jekyll) into a static site whenever I push this repository to GitHub.
+This repository contains data for my blog. It's automatically transformed by [Jekyll](https://github.com/jekyll/jekyll) into a static site whenever I push this repository to GitHub.
+
+## Local development
+
+Use the Ruby version in `.ruby-version`, then run
+
+```sh
+bundle install
+bundle exec jekyll serve --livereload
+```
+
+Use `bundle exec rake preview` to include future posts. Jekyll compiles
+`assets/css/default.scss` into `/assets/css/default.css` during the build.
+
+## Checks
+
+Build the site and check internal links, page landmarks, the feed and sitemap
+with Python 3.9 or later.
+
+```sh
+bundle exec jekyll build
+python3 script/check_site.py
+```
+
+Pass a previous build directory as an optional argument to check that no HTML
+pages disappeared and that the homepage entry links match in order.
 
 ## License
 

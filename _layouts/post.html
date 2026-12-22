@@ -7,11 +7,12 @@ layout: default
     <header>
       <h1>
         {% if page.external-url %}
-          <a class="external" href="{{ page.external-url }}">{{ page.title }}</a>
+          <a class="external" href="{{ page.external-url | escape }}">{{ page.title | escape_once }}</a>
         {% else %}
-          <h1>{{ page.title }}</h1>
+          {{ page.title | escape_once }}
         {% endif %}
       </h1>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
     </header>
 
     {{ content }}

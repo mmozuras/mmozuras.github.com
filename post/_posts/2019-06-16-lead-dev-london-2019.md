@@ -33,7 +33,7 @@ The first day started with the wonderful Lara Hogan taking the stage. [Her book 
 - from forming to storming
   - amygdala, reacting
   - brains, core needs
-  - [BICEPS](bit.ly/biceps-core-needs): belonging, improvement/progress, choice, equality/fairness, predictability, significance/status.
+  - [BICEPS](https://bit.ly/biceps-core-needs): belonging, improvement/progress, choice, equality/fairness, predictability, significance/status.
   - an example through desk move
 - storming - norming
   - feedback equation: observation, the impact of behaviour, question (better "open question") or request
@@ -47,9 +47,9 @@ The first day started with the wonderful Lara Hogan taking the stage. [Her book 
 - there's an API for that, don't jump straight into machine learning
 - [TenserFlow, MobileNet and I'm fine](//aijs.rocks/inspire/tensorflow-mobilenet-and-im-fine/)
 - dynamically generated alt text
-- [pix2pix: cats](zaidalyafeai.github.io/pix2pix/cats.html)
-- [vid2vid](github.com/NVIDIA/vid2vid)
-- [StackGAN](github.com/hanzhanggit/StackGAN)
+- [pix2pix: cats](https://zaidalyafeai.github.io/pix2pix/cats.html)
+- [vid2vid](https://github.com/NVIDIA/vid2vid)
+- [StackGAN](https://github.com/hanzhanggit/StackGAN)
 
 ### [José Caldeira](//twitter.com/jose_e_caldeira), <i>Engage teams to achieve high performance</i>
 

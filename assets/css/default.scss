@@ -1,6 +1,69 @@
-@import 'bourbon/bourbon';
-@import 'variables';
-@import 'responsive';
+---
+---
+// Colors
+$main-color: #00affa;
+
+$white: #fff;
+$light-gray: #efefef;
+$gray: #b0b0b0;
+$transparent-black: rgba(0, 0, 0, .8);
+
+// Typography
+$body-font: 'Vollkorn', 'Times New Roman', 'Times', serif;
+
+$title-font: 'Raleway', sans-serif;
+$title-text-transform: uppercase;
+$title-font-weight: 800;
+
+$blog-title-font-size: .95em;
+
+$post-font-size: 1.3em;
+$post-font-line-height: 1.65em;
+
+$post-title-line-height: 1.3em;
+$post-title-align: center;
+
+$date-font-size: 1em;
+$date-font-style: normal;
+
+$heading-font-size: 1.7em;
+$heading-font-style: normal;
+$heading-top-spacing: 1.5em;
+
+$subheading-font-size: 1.1em;
+$subheading-font-style: normal;
+$subheading-top-spacing: 1.5em;
+
+$subheadings-align: left;
+
+$code-font-family: 'Monaco', 'Courier', 'Courier New', monospace;
+$code-font-size: .75em;
+$code-border-color: $gray;
+$code-background-color: $white;
+
+$code-block-line-height: 1.8em;
+
+$blockquote-font-size: 1em;
+
+// Layout
+
+// Space above and below the header section
+$header-spacing: 200px;
+
+// Space between the date and the post
+$post-content-top-space: 3em;
+
+// Space between the post and the author/tags
+$post-content-bottom-space: 2em;
+
+// Space between posts in ems
+$space-between-posts: 4;
+
+// Author tags top and bottom spacing
+$tags-spacing: 1em;
+
+// Space before and after a <hr>
+$hr-spacing: 4em;
 
 *::selection {
   background: $main-color;
@@ -28,7 +91,7 @@ em {
   font-style: italic;
 }
 
-h1 {
+h1, .post-title {
   font-size: $heading-font-size;
   font-style: $heading-font-style;
   margin-top: $heading-top-spacing;
@@ -45,7 +108,7 @@ header {
   border-bottom: 1px solid $light-gray;
   font-family: $title-font;
   font-weight: $title-font-weight;
-  margin: 0 auto $space-between-posts / 2 * 1em;
+  margin: 0 auto $space-between-posts * .5em;
 
   .container {
     line-height: 1.5em;
@@ -146,7 +209,7 @@ blockquote {
 article {
   font-size: $post-font-size;
   line-height: $post-font-line-height;
-  margin: 0 auto $space-between-posts / 2 * 1em;
+  margin: 0 auto $space-between-posts * .5em;
   padding: 0;
   width: 40rem;
 
@@ -189,7 +252,7 @@ article {
       padding-bottom: 0;
     }
 
-    h1 {
+    h1, .post-title {
       line-height: $post-title-line-height;
       text-align: $post-title-align;
     }
@@ -209,7 +272,7 @@ article {
   }
 
   img {
-    max-height: 100%;
+    height: auto;
     max-width: 100%;
   }
 }
@@ -230,7 +293,7 @@ pre {
   background-color: $code-background-color;
   border: 1px solid $light-gray;
   line-height: $code-block-line-height;
-  overflow: hidden;
+  overflow-x: auto;
   padding: .5em;
   position: relative;
 }
@@ -243,7 +306,7 @@ code {
 p > code {
   background-color: $code-background-color;
   border: 1px solid $light-gray;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .youtube {
@@ -262,4 +325,25 @@ p > code {
     top: 0;
     width: 100%;
   }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+.slides, article header {
+  text-align: center;
+}
+
+.youtube iframe {
+  border: 0;
 }

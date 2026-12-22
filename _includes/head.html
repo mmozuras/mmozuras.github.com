@@ -1,43 +1,33 @@
 <head>
-  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Raleway%3A400%2C600%2C700%2C800%7CVollkorn%3A400%2C400italic%2C700%2C700italic&amp;ver=4.9.4" type="text/css" media="all">
   <meta charset="utf-8">
-  <meta http-equiv="content-type" content="text/html;charset=utf-8" />
-  <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible" >
-  <meta content="width=device-width,initial-scale=1" name="viewport">
-  <meta name="google-site-verification" content="25HZCMZ1yt0Mwusf0ABR7Q8a6OyLP_OcSFLFo8XuFUg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="25HZCMZ1yt0Mwusf0ABR7Q8a6OyLP_OcSFLFo8XuFUg">
 
-  {% if page.title %}
-    {% assign title = page.title %}
-  {% else %}
-    {% assign title = site.title %}
-  {% endif %}
+  {% assign title = page.title | default: site.title | escape_once %}
+  {% assign description = page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape_once %}
+  {% assign background = page.background | default: 'background' %}
+  {% assign image = '/assets/images/' | append: background | append: '.jpg' | absolute_url %}
+  {% assign canonical = page.url | remove: 'index.html' | absolute_url | escape %}
 
-  {% if page.excerpt %}
-    {% assign description = page.excerpt | markdownify | strip_html | strip_newlines | truncate: 160 | escape_once %}
-  {% else %}
-    {% assign description = site.description %}
-  {% endif %}
-
-  {% if page.background %}
-    {% assign background = page.background %}
-  {% else %}
-    {% assign background = 'background' %}
-  {% endif %}
-  {% capture image %}{{ site.url }}/assets/images/{{ background }}.jpg{% endcapture %}
-
-  <title>{{ title }}</title>
-  <meta name="author" content="{{ site.author.name }}" >
+  <title>{{ title }}{% if page.title %} · {{ site.title }}{% endif %}</title>
+  <meta name="author" content="{{ site.author.name }}">
   <meta name="description" content="{{ description }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ site.feed.path | absolute_url }}">
 
-  <meta property="og:type" content="{% if page.title %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ canonical }}">
   <meta property="og:title" content="{{ title }}">
   <meta property="og:description" content="{{ description }}">
-  <meta property="og:image" content="{{ image }}">
+  <meta property="og:image" content="{{ image | escape }}">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:locale" content="{{ site.locale }}">
+  {% if page.layout == 'post' %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% endif %}
 
-  <link href="/assets/css/default.css" rel="stylesheet">
-  <link rel="alternate" type="application/rss+xml" href="{{ site.author.rss }}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:400,600,700,800%7CVollkorn:400,400italic,700,700italic&amp;display=swap">
+  <link rel="stylesheet" href="/assets/css/default.css">
 
   <script async src="https://plausible.io/js/pa-5fOvw4eyDOQ9lDcsHTWxd.js"></script>
   <script>

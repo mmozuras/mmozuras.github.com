@@ -1,19 +1,23 @@
 title: Coding Fearlessly
 description: Coding Fearlessly - thoughts and code by Mindaugas Mozūras.
-url: http://codingfearlessly.com
-locale: en_us
+url: https://codingfearlessly.com
+locale: en_US
 
 author:
   name: Mindaugas Mozūras
   github: mmozuras
   speakerdeck: mmozuras
-  rss: //feeds.feedburner.com/CodingFearlessly
+  rss: https://feeds.feedburner.com/CodingFearlessly
 
 permalink: /:title
 exclude:
   - README.md
   - Rakefile
-  - sass
+  - assets/sass
+  - script
+
+sass:
+  style: compressed
 
 feed:
   path: atom.xml
