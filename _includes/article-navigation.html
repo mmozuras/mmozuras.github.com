@@ -2,7 +2,7 @@
 {% if title_prefix == 'Year ' %}
   {% assign series = site.categories.post | where_exp: "item", "item.url contains '/year-'" %}
   {% assign archive = '/#years' %}
-  {% assign label = 'All reflections' %}
+  {% assign label = 'Year in review' %}
 {% else %}
   {% assign series = site.categories.post | where_exp: "item", "item.external-url == nil" %}
   {% assign archive = '/writing' %}
