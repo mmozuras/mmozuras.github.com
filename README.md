@@ -25,7 +25,11 @@ python3 script/check_site.py
 ```
 
 Pass a previous build directory as an optional argument to check that no HTML
-pages disappeared and that the homepage entry links match in order.
+pages disappeared and that the archive links match in order.
+
+The homepage shows the five latest entries automatically. Edit the ordered
+`selected` list in `index.html` to feature other posts by permalink. Posts titled
+`Year YYYY` also appear in the annual reflections section.
 
 ## License
 

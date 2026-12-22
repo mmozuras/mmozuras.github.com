@@ -1,21 +1,18 @@
 ---
 layout: default
 title: Talks
-background: background
 ---
-
-<div>
-  <h1>What have I spoken about before?</h1>
-  {% for post in site.categories.talk %}
-    <article class="talk">
-      <a href="{{ post.url }}">
-        <span> {{ post.title | escape_once }}</span>
-        <span class="year">{{ post.date | date: "%Y" }}</span>
-      </a>
-    </article>
-  {% endfor %}
-</div>
-
-<div>
-  <p class="slides">All of my slides can be found on <a href="https://speakerdeck.com/{{ site.author.speakerdeck }}">Speaker Deck</a>.</p>
+<div class="archive">
+  <h1>Talks</h1>
+  <p>Find my slides on <a href="https://speakerdeck.com/{{ site.author.speakerdeck }}">Speaker Deck ↗</a></p>
+  <div class="entries">
+    {% for talk in site.categories.talk %}
+      <article class="entry">
+        <header>
+          <h2><a href="{{ talk.url }}">{{ talk.title | escape_once }}</a></h2>
+          <time datetime="{{ talk.date | date_to_xmlschema }}">{{ talk.date | date: "%Y" }}</time>
+        </header>
+      </article>
+    {% endfor %}
+  </div>
 </div>

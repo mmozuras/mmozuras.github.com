@@ -1,0 +1,14 @@
+{% assign prefix = include.post.title | slice: 0, 5 %}
+{% if include.post.external-url %}
+  {% assign type = 'elsewhere' %}
+{% elsif prefix == 'Year ' %}
+  {% assign type = 'years' %}
+{% else %}
+  {% assign type = 'essays' %}
+{% endif %}
+<article class="entry {{ type }}">
+  <header>
+    <{{ include.heading }}><a href="{{ include.post.external-url | default: include.post.url | escape }}">{{ include.post.title | escape_once }}{% if include.post.external-url %} <span aria-hidden="true">↗</span>{% endif %}</a></{{ include.heading }}>
+    <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%-d %B %Y" }}</time>
+  </header>
+</article>

@@ -1,0 +1,27 @@
+{% assign title_prefix = page.title | slice: 0, 5 %}
+{% if title_prefix == 'Year ' %}
+  {% assign series = site.categories.post | where_exp: "item", "item.url contains '/year-'" %}
+  {% assign archive = '/#years' %}
+  {% assign label = 'All reflections' %}
+{% else %}
+  {% assign series = site.categories.post | where_exp: "item", "item.external-url == nil" %}
+  {% assign archive = '/writing' %}
+  {% assign label = 'All writing' %}
+{% endif %}
+<nav class="article-links" aria-label="Related writing">
+  {% for item in series %}
+    {% if item.url == page.url %}
+      {% unless forloop.last %}
+        {% assign older = series[forloop.index] %}
+        <a rel="prev" href="{{ older.url }}">← {{ older.title | escape_once }}</a>
+      {% endunless %}
+      {% unless forloop.first %}
+        {% assign next_index = forloop.index0 | minus: 1 %}
+        {% assign newer = series[next_index] %}
+        <a rel="next" href="{{ newer.url }}">{{ newer.title | escape_once }} →</a>
+      {% endunless %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  <a class="archive-link" href="{{ archive }}">{{ label }}</a>
+</nav>

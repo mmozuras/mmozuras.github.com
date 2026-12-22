@@ -1,17 +1,22 @@
 <!doctype html>
 <html lang="en">
   {% include head.html %}
-  <body>
-    <header>
-      {% include navigation.html %}
-
-      {% if page.background %}
-        <div class="background" style="background-image: url(/assets/images/{{ page.background }}.jpg);"></div>
-      {% endif %}
-    </header>
-
-    <main>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    {% include navigation.html %}
+    <main id="main">
       {{ content }}
     </main>
+    <footer class="colophon">
+      <span>© {{ site.author.name }}</span>
+      <nav aria-label="Profiles and feed">
+        <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+        <a href="https://www.linkedin.com/in/mindaugasmozuras">LinkedIn</a>
+        <a href="https://www.goodreads.com/user/show/36968510-mindaugas-moz-ras">Goodreads</a>
+        <a href="https://letterboxd.com/mmozuras/">Letterboxd</a>
+        <a href="{{ site.author.rss }}">RSS</a>
+      </nav>
+      {% unless page.url == "/" %}<a href="#top">Back to top ↑</a>{% endunless %}
+    </footer>
   </body>
 </html>

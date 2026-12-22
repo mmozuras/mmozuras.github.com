@@ -3,3 +3,4 @@ _site/
 .sass-cache
 .jekyll-cache
 .DS_Store
+/_design-preview/

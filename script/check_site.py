@@ -12,7 +12,10 @@ errors = []
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
+        self.path = path
+        self.ids = set()
         self.tags = []
+        self.main_navs = 0
         self.in_header = False
         self.redirect = False
         self.entries = []
@@ -24,10 +27,20 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         self.tags.append(tag)
         attrs = dict(attrs)
+        if "id" in attrs:
+            if attrs["id"] in self.ids:
+                errors.append(f"{self.path}: duplicate id {attrs['id']}")
+            self.ids.add(attrs["id"])
+        if tag == "img" and "alt" not in attrs:
+            errors.append(f"{self.path}: missing image alt attribute")
+        if tag == "meta" and attrs.get("property") == "og:image":
+            self.links.append(attrs["content"])
         if tag == "link" and attrs.get("rel") == "canonical":
             self.canonicals.append(attrs["href"])
         if tag == "meta" and attrs.get("http-equiv") == "refresh":
             self.redirect = True
+        if tag == "nav" and attrs.get("aria-label") == "Main":
+            self.main_navs += 1
         if tag == "header":
             self.in_header = True
         if tag == "a" and self.in_header and "article" in self.tags:
@@ -45,11 +58,13 @@ for name in ("atom.xml", "sitemap.xml"):
     ElementTree.parse(root / name)
 
 for path in root.rglob("*.html"):
-    page = Page(path)
     if path.is_relative_to(root / "static"):
         continue
+    page = Page(path)
     if not page.redirect:
-        for tag in ("main", "h1", "nav"):
+        if page.main_navs != 1:
+            errors.append(f"{path}: expected one main navigation")
+        for tag in ("main", "h1"):
             if page.tags.count(tag) != 1:
                 errors.append(f"{path}: expected one {tag}")
     if len(page.canonicals) != 1 or not page.canonicals[0].startswith("https://"):
@@ -61,6 +76,13 @@ for path in root.rglob("*.html"):
         target = root / unquote(url.path).lstrip("/")
         if not any(p.is_file() for p in (target, Path(str(target) + ".html"), target / "index.html")):
             errors.append(f"{path}: missing {href}")
+
+archive = Page(root / "writing.html").entries
+home = Page(root / "index.html")
+if not archive or home.entries[:5] != archive[:5]:
+    errors.append("Recent writing must match the latest archive entries")
+if "/writing" not in home.links or not set(home.entries).issubset(archive):
+    errors.append("Check homepage links against the writing archive")
 
 if len(sys.argv) > 1:
     previous = Path(sys.argv[1])
@@ -74,9 +96,12 @@ if len(sys.argv) > 1:
             url.replace("http://", "https://", 1) for url in Page(path).canonicals
         ]:
             errors.append(f"Redirect changed: {path}")
-    if Page(previous / "index.html").entries != Page(root / "index.html").entries:
-        errors.append("Homepage article links changed")
+    old_archive = previous / "writing.html"
+    if not old_archive.exists():
+        old_archive = previous / "index.html"
+    if Page(old_archive).entries != archive:
+        errors.append("Archive article links changed")
 
-print(len(Page(root / "index.html").entries), "homepage entries")
+print(len(archive), "archive entries")
 if errors:
     sys.exit("\n".join(errors))

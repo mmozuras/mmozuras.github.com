@@ -1,0 +1,20 @@
+---
+layout: default
+title: All writing
+permalink: /writing
+---
+<section class="archive">
+  <h1>All writing</h1>
+  <fieldset>
+    <legend>Filter writing</legend>
+    <label><input type="radio" name="type" value="all" checked>All</label>
+    <label><input type="radio" name="type" value="essays">Essays</label>
+    <label><input type="radio" name="type" value="years">Year in review</label>
+    <label><input type="radio" name="type" value="elsewhere">Elsewhere</label>
+  </fieldset>
+  <div class="entries">
+    {% for post in site.categories.post %}
+      {% include entry.html post=post heading="h2" %}
+    {% endfor %}
+  </div>
+</section>

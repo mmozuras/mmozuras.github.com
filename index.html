@@ -1,28 +1,47 @@
 ---
 layout: default
 background: background
+selected:
+  - /a-user-guide-to-me
+  - /decision-making-and-organizational-structure
+  - /recommended-software-engineering-books
+  - /personal-change
+  - /bring-me-problems
 ---
+<img class="panorama" src="/assets/images/{{ page.background }}.jpg" alt="" width="2000" height="700">
+<div class="home">
+  <h1>Hi, I’m Mindaugas.</h1>
+  <p>I’m a software developer, book reader, occasional speaker, and all-around geek. These days, I’m the CTO at Vinted.</p>
 
-<h1 class="visually-hidden">{{ site.title }}</h1>
-<div>
-  {% for post in site.categories.post %}
-    <article>
-      <header>
-        <h2 class="post-title">
-          {% if post.external-url %}
-            <a class="external" href="{{ post.external-url | escape }}">{{ post.title | escape_once }}</a>
-          {% else %}
-            <a href="{{ post.url }}">{{ post.title | escape_once }}</a>
-          {% endif %}
-        </h2>
-      </header>
+  <section id="writing">
+    <div class="section-title">
+      <h2>Recent writing</h2>
+      <a href="/writing">All writing →</a>
+    </div>
+    {% for post in site.categories.post limit:5 %}
+      {% include entry.html post=post heading="h3" %}
+    {% endfor %}
+  </section>
 
-      <div class="excerpt">
-        {{ post.excerpt }}
-        {% unless post.external-url %}
-          <a href="{{ post.url }}" aria-label="Full post: {{ post.title | escape_once }}">full post &rarr;</a>
-        {% endunless %}
-      </div>
-    </article>
-  {% endfor %}
+  <section>
+    <h2>Selected writing</h2>
+    {% for path in page.selected %}
+      {% assign selected_post = site.categories.post | where: "url", path | first %}
+      {% if selected_post %}
+        {% include entry.html post=selected_post heading="h3" %}
+      {% endif %}
+    {% endfor %}
+  </section>
+
+  <section id="years">
+    <h2>Year in review</h2>
+    <div class="year-links">
+      {% for post in site.categories.post %}
+        {% assign prefix = post.title | slice: 0, 5 %}
+        {% if prefix == 'Year ' %}
+          <a href="{{ post.url }}">{{ post.title | remove_first: 'Year ' }}</a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
 </div>
