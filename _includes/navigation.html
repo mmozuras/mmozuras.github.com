@@ -4,7 +4,7 @@
   </a>
   <nav aria-label="Main">
     <a href="/writing"{% if page.url == '/writing' or page.categories contains 'post' %} aria-current="true"{% endif %}>Writing</a>
-    <a href="/talks"{% if page.title == 'Talks' or page.categories contains 'talk' %} aria-current="true"{% endif %}>Talks</a>
+    <a href="/talks"{% if page.url == '/talks' or page.categories contains 'talk' %} aria-current="true"{% endif %}>Speaking</a>
     <a href="/about"{% if page.layout == 'page' %} aria-current="true"{% endif %}>About</a>
   </nav>
 </header>

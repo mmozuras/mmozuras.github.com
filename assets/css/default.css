@@ -92,11 +92,21 @@ fieldset { display: none; padding: 0; border: 0; margin: 0; min-width: 0; }
   label { cursor: pointer; padding: .35rem 0; }
   label:hover, label:has(:checked) { color: var(--accent); box-shadow: 0 2px var(--accent); }
   label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
+  fieldset:has([value="essays"]:checked) + .entries .archive-year:not(:has(.essays)),
   fieldset:has([value="essays"]:checked) + .entries .entry:not(.essays),
+  fieldset:has([value="years"]:checked) + .entries .archive-year:not(:has(.years)),
   fieldset:has([value="years"]:checked) + .entries .entry:not(.years),
+  fieldset:has([value="elsewhere"]:checked) + .entries .archive-year:not(:has(.elsewhere)),
   fieldset:has([value="elsewhere"]:checked) + .entries .entry:not(.elsewhere) { display: none; }
 }
 .entries { width: 100%; }
+.archive-year + .archive-year { margin-top: 2rem; }
+.archive-year h2 {
+  margin-bottom: .75rem;
+  font-size: 1.45rem;
+  font-variant-numeric: lining-nums;
+}
+.archive-year, .speaking section { scroll-margin-top: 1rem; }
 .entry { border-top: 1px solid var(--rule); position: relative; }
 .entry header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 1rem 0; }
 .entry :is(h2, h3) { font-size: clamp(1.05rem, 2vw, 1.18rem); text-transform: uppercase; letter-spacing: normal; line-height: 1.35; }

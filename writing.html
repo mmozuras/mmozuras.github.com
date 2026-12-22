@@ -14,8 +14,14 @@ permalink: /writing
     <label><input type="radio" name="type" value="elsewhere">Elsewhere</label>
   </fieldset>
   <div class="entries">
-    {% for post in site.categories.post %}
-      {% include entry.html post=post heading="h2" %}
+    {% assign years = site.categories.post | group_by_exp: "post", "post.date | date: '%Y'" %}
+    {% for year in years %}
+      <section class="archive-year" id="year-{{ year.name }}">
+        <h2>{{ year.name }}</h2>
+        {% for post in year.items %}
+          {% include entry.html post=post heading="h3" %}
+        {% endfor %}
+      </section>
     {% endfor %}
   </div>
 </section>
