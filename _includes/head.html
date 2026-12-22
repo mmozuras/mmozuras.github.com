@@ -28,6 +28,45 @@
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
   {% endif %}
 
+  {% include structured-data.html %}
+
+  <script>
+    (() => {
+      const root = document.documentElement
+      const system = window.matchMedia('(prefers-color-scheme: dark)')
+      let preference
+      try {
+        preference = localStorage.getItem('theme')
+      } catch {
+        // Storage may be disabled.
+      }
+
+      function applyTheme() {
+        const dark = preference ? preference === 'dark' : system.matches
+        root.dataset.theme = dark ? 'dark' : 'light'
+        const toggle = document.getElementById('theme-toggle')
+        if (toggle) toggle.setAttribute('aria-checked', String(dark))
+      }
+
+      applyTheme()
+      system.addEventListener('change', applyTheme)
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('theme-toggle')
+        applyTheme()
+        toggle.hidden = false
+        toggle.addEventListener('click', () => {
+          preference = root.dataset.theme === 'dark' ? 'light' : 'dark'
+          applyTheme()
+          try {
+            localStorage.setItem('theme', preference)
+          } catch {
+            // Keep the choice for this page.
+          }
+        })
+      })
+    })()
+  </script>
+
   <link rel="stylesheet" href="/assets/css/fonts.css">
   <link rel="stylesheet" href="/assets/css/default.css">
 

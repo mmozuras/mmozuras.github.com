@@ -1,0 +1,43 @@
+{% assign profile_url = '/about' | absolute_url %}
+{% if page.url == '/about' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ profile_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "{{ profile_url }}#person",
+    "name": {{ site.author.name | jsonify }},
+    "alternateName": "Mindaugas Mozuras",
+    "jobTitle": "CTO",
+    "worksFor": { "@type": "Organization", "name": "Vinted" },
+    "url": {{ profile_url | jsonify }},
+    "sameAs": [
+      "https://www.linkedin.com/in/mindaugasmozuras",
+      "https://github.com/{{ site.author.github }}",
+      "https://www.goodreads.com/user/show/36968510-mindaugas-moz-ras",
+      "https://letterboxd.com/mmozuras/",
+      "https://speakerdeck.com/{{ site.author.speakerdeck }}"
+    ]
+  }
+}
+</script>
+{% elsif page.categories contains 'post' and page.external-url == nil %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "headline": {{ page.title | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "image": {{ image | jsonify }},
+  "author": {
+    "@type": "Person",
+    "@id": "{{ profile_url }}#person",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ profile_url | jsonify }}
+  }
+}
+</script>
+{% endif %}
