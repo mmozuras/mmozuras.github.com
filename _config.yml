@@ -15,9 +15,6 @@ exclude:
   - Rakefile
   - script
 
-sass:
-  style: compressed
-
 feed:
   path: atom.xml
 

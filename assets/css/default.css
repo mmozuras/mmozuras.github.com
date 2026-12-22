@@ -1,5 +1,3 @@
----
----
 :root {
   color-scheme: light dark;
   --paper: #ffffff;
@@ -96,9 +94,9 @@ fieldset { display: none; padding: 0; border: 0; margin: 0; min-width: 0; }
   label { cursor: pointer; padding: .35rem 0; }
   label:hover, label:has(:checked) { color: var(--accent); box-shadow: 0 2px var(--accent); }
   label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
-  @each $type in essays, years, elsewhere {
-    fieldset:has([value="#{$type}"]:checked) + .entries .entry:not(.#{$type}) { display: none; }
-  }
+  fieldset:has([value="essays"]:checked) + .entries .entry:not(.essays),
+  fieldset:has([value="years"]:checked) + .entries .entry:not(.years),
+  fieldset:has([value="elsewhere"]:checked) + .entries .entry:not(.elsewhere) { display: none; }
 }
 .entries { width: 100%; }
 .entry { border-top: 1px solid var(--rule); position: relative; }

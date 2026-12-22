@@ -11,8 +11,8 @@ bundle install
 bundle exec jekyll serve --livereload
 ```
 
-Use `bundle exec rake preview` to include future posts. Jekyll compiles
-`assets/css/default.scss` into `/assets/css/default.css` during the build.
+Use `bundle exec rake preview` to include future posts. Edit `assets/css/default.css`
+directly. GitHub Pages serves this stylesheet without Sass compilation.
 
 ## Checks
 
