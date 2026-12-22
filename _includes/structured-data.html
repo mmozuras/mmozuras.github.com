@@ -1,5 +1,16 @@
 {% assign profile_url = '/about' | absolute_url %}
-{% if page.url == '/about' %}
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "{{ canonical }}#website",
+  "name": {{ site.title | jsonify }},
+  "url": {{ canonical | jsonify }},
+  "author": { "@id": "{{ profile_url }}#person" }
+}
+</script>
+{% elsif page.url == '/about' %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
