@@ -1,6 +1,10 @@
 ---
 title: The Three Last Conversations
 permalink: talk/the-three-last-conversations
+slides: the-three-last-conversations
+events: Agile Tour Kaunas · Velocity London · Build Stuff Vilnius
+recordings:
+  - "9t-N008hUw8"
 ---
 
 This talk is about mistakes, diving saves, honesty and delivering bad news. But most importantly, it's about effort and result. It answers which of them is more valuable to me and why.
@@ -13,4 +17,6 @@ Presented at Agile Tour Kaunas, Velocity London and Build Stuff Vilnius.
 
 ## Video
 
-{% include youtube_embed.html id="9t-N008hUw8" %}
+{% for video in page.recordings %}
+  {% include youtube_embed.html id=video %}
+{% endfor %}

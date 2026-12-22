@@ -1,6 +1,8 @@
 ---
 title: Am I Still Productive?
 permalink: talk/am-i-still-productive
+slides: am-i-still-productive
+events: Topconf Tallinn
 ---
 
 Going from a Software Engineer to Head of Engineering was hard. This talk is about how I've adjusted my productivity gauges and what it means to be a productive leader.

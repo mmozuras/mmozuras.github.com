@@ -32,7 +32,7 @@ body {
   font: 1rem/1.5 var(--sans);
   overflow-wrap: anywhere;
 }
-.navigation, .home, .colophon, .archive, .prose { width: min(90%, 52rem); margin-inline: auto; }
+.navigation, .home, .colophon, .archive, .speaking, .prose { width: min(90%, 52rem); margin-inline: auto; }
 a { color: var(--accent); text-underline-offset: .2em; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
@@ -105,7 +105,7 @@ fieldset { display: none; padding: 0; border: 0; margin: 0; min-width: 0; }
 .entry header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 1rem 0; }
 .entry h2, .entry h3 { font-size: clamp(1.05rem, 2vw, 1.18rem); text-transform: uppercase; letter-spacing: normal; line-height: 1.35; }
 .entry span { font: 1.1rem system-ui; }
-.entry a::after { content: ""; position: absolute; inset: 0; }
+.entry:not(.session) a::after { content: ""; position: absolute; inset: 0; }
 .entry a:hover { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; }
 time { white-space: nowrap; font: 1rem var(--serif); color: var(--muted); font-variant-numeric: lining-nums; }
 
@@ -180,4 +180,18 @@ pre { padding: 1.1rem; overflow-x: auto; tab-size: 2; }
   .entry header { flex-direction: column; gap: .35rem; padding: 1rem 0; }
   .prose { font-size: 1.13rem; }
   .colophon span { width: 100%; }
+}
+
+.speaking { margin-block: 2rem 4rem; }
+.speaking h1, .speaking h2 { text-transform: uppercase; }
+.speaking section > h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 3rem 0 1.3rem; }
+.speaking .jump { display: flex; gap: .6rem 1.5rem; flex-wrap: wrap; margin-block: 1.25rem 2rem; }
+.speaking .entry { padding: 1.3rem 0; }
+.speaking .entry header { padding: 0; }
+.speaking .entry p { margin: .4rem 0 0; font: 1.1rem/1.45 var(--serif); color: var(--muted); }
+.resources { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: .65rem; }
+.speaking .resources a, .speaking .jump a {
+  font: 700 .94rem/1.6 var(--sans);
+  color: var(--accent);
+  text-decoration: underline;
 }

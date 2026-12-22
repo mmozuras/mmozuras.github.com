@@ -1,5 +1,6 @@
 ---
 title: My Ruby Story &#35;40
+appearance: Podcast
 external-url: https://devchat.tv/my-ruby-story/mrs-040-mindaugas-mozuras
 ---
 

@@ -4,7 +4,7 @@
   <meta name="google-site-verification" content="25HZCMZ1yt0Mwusf0ABR7Q8a6OyLP_OcSFLFo8XuFUg">
 
   {% assign title = page.title | default: site.title | escape_once %}
-  {% assign description = page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape_once %}
+  {% assign description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape_once %}
   {% assign background = page.background | default: 'background' %}
   {% assign image = '/assets/images/' | append: background | append: '.jpg' | absolute_url %}
   {% assign canonical = page.url | remove: 'index.html' | absolute_url | escape %}

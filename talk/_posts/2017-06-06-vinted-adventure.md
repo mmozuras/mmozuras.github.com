@@ -1,6 +1,8 @@
 ---
 title: Vinted Adventure
 permalink: talk/vinted-adventure
+slides: vinted-adventure
+events: CodeAcademy Kids summer business camp
 ---
 
 Startup life is not all cakes and unicorns.

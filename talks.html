@@ -1,18 +1,44 @@
 ---
 layout: default
 title: Talks
+description: Conference talks, slides, recordings, podcasts and interviews with Mindaugas Mozūras.
 ---
-<div class="archive">
+<div class="speaking">
   <h1>Talks</h1>
-  <p>Find my slides on <a href="https://speakerdeck.com/{{ site.author.speakerdeck }}">Speaker Deck ↗</a></p>
-  <div class="entries">
-    {% for talk in site.categories.talk %}
-      <article class="entry">
-        <header>
-          <h2><a href="{{ talk.url }}">{{ talk.title | escape_once }}</a></h2>
-          <time datetime="{{ talk.date | date_to_xmlschema }}">{{ talk.date | date: "%Y" }}</time>
-        </header>
-      </article>
-    {% endfor %}
+  <div class="jump">
+    <a href="#appearances">Podcasts &amp; interviews ↓</a>
+    <a href="https://speakerdeck.com/{{ site.author.speakerdeck }}">Speaker Deck ↗</a>
   </div>
+
+  {% assign decks = 'https://speakerdeck.com/' | append: site.author.speakerdeck | append: '/' %}
+  {% for talk in site.categories.talk %}
+    <article class="entry session">
+      <header>
+        <h2><a href="{{ talk.url }}">{{ talk.title | escape_once }}</a></h2>
+        <time datetime="{{ talk.date | date_to_xmlschema }}">{{ talk.date | date: "%-d %B %Y" }}</time>
+      </header>
+      {% if talk.events %}<p>{{ talk.events | escape }}</p>{% endif %}
+      <div class="resources">
+        {% if talk.slides %}
+          <a href="{{ decks }}{{ talk.slides }}" aria-label="Slides for {{ talk.title | escape_once }}">Slides ↗</a>
+        {% endif %}
+        {% if talk.alternate_slides %}
+          <a href="{{ decks }}{{ talk.alternate_slides }}">Agile Day slides ↗</a>
+        {% endif %}
+        {% for video in talk.recordings %}
+          {% capture video_label %}Recording{% if talk.recordings.size > 1 %} {{ forloop.index }}{% endif %}{% endcapture %}
+          <a href="https://www.youtube.com/watch?v={{ video }}" aria-label="{{ video_label }} of {{ talk.title | escape_once }}">{{ video_label }} ↗</a>
+        {% endfor %}
+      </div>
+    </article>
+  {% endfor %}
+
+  <section id="appearances">
+    <h2>Podcasts &amp; interviews</h2>
+    {% for post in site.categories.post %}
+      {% if post.appearance %}
+        {% include entry.html post=post heading="h3" %}
+      {% endif %}
+    {% endfor %}
+  </section>
 </div>

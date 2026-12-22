@@ -1,5 +1,6 @@
 ---
 title: CTO Connection Podcast - Mental health for engineering leaders
+appearance: Podcast
 external-url: https://podcast.geekswholead.com/1788616/11097984-short-byte-mindaugas-mozuras-mental-health-for-engineering-leaders
 ---
 

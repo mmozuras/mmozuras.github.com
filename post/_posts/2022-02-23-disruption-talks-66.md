@@ -1,5 +1,6 @@
 ---
 title: Disruption Talks Ep. 66
+appearance: Podcast
 external-url: https://podcasts.apple.com/us/podcast/ep-66-engineering-at-scale-key-pillars-behind-europes/id1586464669?i=1000551994186
 ---
 

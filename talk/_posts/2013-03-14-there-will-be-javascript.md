@@ -1,6 +1,7 @@
 ---
 title: There Will Be JavaScript
 permalink: talk/there-will-be-javascript
+slides: there-will-be-javascript
 ---
 
 ## Slides

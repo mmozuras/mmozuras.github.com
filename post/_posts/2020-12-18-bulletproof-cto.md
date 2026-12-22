@@ -1,5 +1,6 @@
 ---
 title: Bulletproof CTO Episode-1
+appearance: Panel
 external-url: https://www.youtube.com/watch?v=4FICyKRlhcU
 ---
 

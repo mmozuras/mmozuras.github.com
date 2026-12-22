@@ -1,5 +1,6 @@
 ---
 title: CXO Secrets S3 E3
+appearance: Podcast
 external-url: https://edsxevents.com/cxo-secret/adapting-to-lead-growth-change-resilience-with-mindaugas-mozuras-cto-at-vinted/
 ---
 

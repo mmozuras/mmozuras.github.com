@@ -1,6 +1,8 @@
 ---
 title: Sustainable Speed
 permalink: talk/sustainable-speed
+slides: sustainable-speed
+events: Mobile One Paris · DeX · VilniusPHP
 ---
 
 This talk is about how we approach Engineering at Vinted. Sustainable speed is a crucial element of our approach.

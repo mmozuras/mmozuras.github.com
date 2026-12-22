@@ -1,6 +1,10 @@
 ---
 title: The Secret
 permalink: talk/the-secret
+slides: the-secret
+events: No Trolls Allowed · Agile Tour Vilnius
+recordings:
+  - "bQYJEj7w0q4"
 ---
 
 The Secret of writing code is that it's not about writing code. Teams, not individuals, create the software we all use today. Those, who can type the fastest, commit the most code, know the latest tools, review all the pull requests don't make the best team.
@@ -15,4 +19,6 @@ Presented at No Trolls Allowed and [Agile Tour](//2019.agileturas.lt/vilnius/spe
 
 ## Video
 
-{% include youtube_embed.html id="bQYJEj7w0q4" %}
+{% for video in page.recordings %}
+  {% include youtube_embed.html id=video %}
+{% endfor %}

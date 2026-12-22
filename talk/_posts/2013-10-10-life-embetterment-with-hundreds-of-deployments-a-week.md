@@ -1,6 +1,11 @@
 ---
 title: Life Embetterment With Hundreds of Deployments a Week
 permalink: talk/life-embetterment-with-hundreds-of-deployments-a-week
+slides: life-embetterment-with-hundreds-of-deployments-a-week
+events: Agile Tour Vilnius · With Tomas Varaneckas
+recordings:
+  - "8AGaCJfHDx8"
+  - "xSs2SFVKYLE"
 ---
 
 Continuous Deployment and how Vinted journeyed to it. Me and Tomas Varaneckas presented it at Agile Tour Vilnius.
@@ -11,5 +16,6 @@ Continuous Deployment and how Vinted journeyed to it. Me and Tomas Varaneckas pr
 
 ## Videos
 
-{% include youtube_embed.html id="8AGaCJfHDx8" %}
-{% include youtube_embed.html id="xSs2SFVKYLE" %}
+{% for video in page.recordings %}
+  {% include youtube_embed.html id=video %}
+{% endfor %}

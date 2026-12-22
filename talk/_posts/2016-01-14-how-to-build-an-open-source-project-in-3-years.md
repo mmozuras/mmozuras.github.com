@@ -1,6 +1,7 @@
 ---
 title: How to Build an Open Source Project in 3 Years
 permalink: talk/how-to-build-an-open-source-project-in-3-years
+slides: how-to-build-an-open-source-project-in-3-years
 ---
 
 A tale about how and why I've built an open source gem named Pronto and things I've learned along the way.

@@ -1,5 +1,6 @@
 ---
 title: Musings on Personal and Professional Growth
+appearance: Interview
 external-url: https://medium.com/vinted-stories/mindaugas-mozūras-musings-on-personal-and-professional-growth-4173b96a0d75
 ---
 
