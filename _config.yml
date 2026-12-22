@@ -12,7 +12,6 @@ author:
 permalink: /:title
 exclude:
   - README.md
-  - Rakefile
   - script
 
 feed:

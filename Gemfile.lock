@@ -92,7 +92,6 @@ DEPENDENCIES
   jekyll-feed
   jekyll-redirect-from
   jekyll-sitemap
-  rake
 
 BUNDLED WITH
   4.0.6
