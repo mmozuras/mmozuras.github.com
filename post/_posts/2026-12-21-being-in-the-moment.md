@@ -14,7 +14,7 @@ Quite often, it was seeing how much my wife was enjoying a particular experience
 
 <!--more-->
 
-### Planning
+## Planning
 
 As you can probably imagine, there's quite a bit of figuring out what to do next when you have a small child.
 
@@ -26,7 +26,7 @@ I'm not entirely sure why. Maybe the emotions I experience are simply stronger? 
 
 Or maybe there's a similarity to how I experience vacations with my wife. A lot of the joy I derive from spending time with my son comes from seeing how much joy he derives from whatever it is that he's doing.
 
-### Figuring Things Out
+## Figuring Things Out
 
 I'm particularly fond of watching my son figure things out. I think some of the strongest positive emotions I've experienced as a parent have been while witnessing him figure something out for the first time.
 
@@ -40,7 +40,7 @@ At some point, while playing with one toy, he must have had an idea of what he c
 
 (_the irony of how much joy I derived from witnessing my son develop the ability to plan ahead is not lost on me_)
 
-### Baby Cappuccino
+## Baby Cappuccino
 
 But I also thoroughly enjoy just watching him play. Or, more generally, seeing him enjoy something.
 
@@ -52,7 +52,7 @@ A baby cappuccino, for those unfamiliar with the concept, is just hot milk serve
 
 The way his face lights up when he drinks his baby cappuccino from a tiny espresso cup...
 
-### Now
+## Now
 
 While writing this blog post, I got to thinking about whether, in those moments, I'm conscious of how fleeting this period of his life is. Whether I occasionally think about how, in a few years, this particular weekend routine will cease to exist.
 

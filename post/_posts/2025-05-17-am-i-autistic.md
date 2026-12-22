@@ -22,7 +22,7 @@ Overall, I liked "Unmasking Autism", even if the latter chapters felt too US-cen
 
 I hoped for this outcome when I decided to read a book on neurodiversity - I wanted to become more aware and conscious. But then, something unexpected happened while reading it. Quite a few of the experiences described felt familiar, even if not to the extent people described in the book underwent them.
 
-### Experiences
+## Experiences
 
 In "Unmasking Autism", there are many examples of what autistic people experience and how those experiences feel to them. Even if some examples felt extreme (e.g. "detached from the world, with no trust in others or my potential"), I still could relate to them at some level. Below are a few patterns I recognized in myself. None of these are new, but the book gave me a different perspective.
 
@@ -38,7 +38,7 @@ These aren't new revelations. They're just how I am. But reading the book gave m
 
 (_multiple friends were surprised that I've only asked this question now instead of much earlier in life_)
 
-### Am I?
+## Am I?
 
 I took two online tests. Online tests can't give a diagnosis, nor should they be fully trusted, but I wanted to see whether my question has a basis. Overall, self-assessment has limits, and I'm not trying to co-opt a diagnosis. Both tests came out "borderline autistic" - not a strong yes, not a firm no.
 

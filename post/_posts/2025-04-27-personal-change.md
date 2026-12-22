@@ -16,7 +16,7 @@ There is the type of growth that requires personal change. That means not just a
 
 I want to share two examples from my experience at Vinted, where transformative growth significantly impacted me. Both examples highlight how deeply intertwined professional roles can become with identities—and how adjusting these connections is often necessary, albeit difficult, for actual growth.
 
-### Principled
+## Principled
 
 The first example revolves around principles and flexibility.
 
@@ -34,7 +34,7 @@ Forcing myself is precisely what I had to do. I had to fake being flexible to ma
 
 It took a while, but over time, I realized that being principled doesn't have to mean being inflexible. I changed my mental model to allow for flexibility more often. I accepted that nuance and compromise are necessary for leadership, especially when working with peers. I believe I can now navigate various work situations more effectively and decisively.
 
-### Identity
+## Identity
 
 The second example is about identity and my emotional connection to Vinted.
 
@@ -56,7 +56,7 @@ A couple of months of reflection, mixed with some nights of abysmal sleep, follo
 
 This healthier balance allowed me to approach challenges more level-headedly and with less emotional volatility. This shift didn't diminish my care or passion for Vinted. Instead, it freed me to engage more authentically and sustainably. I genuinely believe that I can contribute better to Vinted's success with this healthier connection.
 
-### Change
+## Change
 
 Growth through personal change is uncomfortable precisely because it involves reshaping core parts of who we are, not merely adding new ones. Yet, in my experience, these uncomfortable adjustments lead to the most meaningful growth.
 

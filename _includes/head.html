@@ -10,6 +10,8 @@
   {% assign canonical = page.url | remove: 'index.html' | absolute_url | escape %}
 
   <title>{{ title }}{% if page.title %} · {{ site.title }}{% endif %}</title>
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="author" content="{{ site.author.name }}">
   <meta name="description" content="{{ description }}">
   <link rel="canonical" href="{{ canonical }}">

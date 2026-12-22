@@ -14,7 +14,7 @@ Jeff's [Recommended Reading for Developers](//blog.codinghorror.com/recommended-
 
 (_to be clear, I'm not recommending ignoring professors_)
 
-### Books
+## Books
 
 I've consciously tried to limit myself when crafting the list of recommendations. My initial target was twelve. I ended up with fifteen. Almost.
 

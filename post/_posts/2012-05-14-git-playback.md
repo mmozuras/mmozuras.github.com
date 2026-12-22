@@ -4,7 +4,7 @@ redirect_from: 2012/05/14/git-playback/
 hn: //news.ycombinator.com/item?id=3972107
 ---
 
-It was a lovely Saturday afternoon... I just did a [code kata](//en.wikipedia.org/wiki/Kata_(programming\)), but I was not entirely happy and not sure how to do it better. So I decided to look at how other developers tackled the same problem. Found a dozen repositories on [GitHub](//github.com), but there were a couple of problems:
+It was a lovely Saturday afternoon... I just did a [code kata](https://en.wikipedia.org/wiki/Kata_(programming)), but I was not entirely happy and not sure how to do it better. So I decided to look at how other developers tackled the same problem. Found a dozen repositories on [GitHub](//github.com), but there were a couple of problems:
 
 * A lot of them consisted of exactly one commit.
 * Looking through commits on GitHub is not the most convenient solution in this case.

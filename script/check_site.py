@@ -13,9 +13,11 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.path = path
+        self.errors = []
         self.ids = set()
         self.tags = []
         self.main_navs = 0
+        self.heading_level = 0
         self.in_header = False
         self.redirect = False
         self.entries = []
@@ -27,12 +29,20 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         self.tags.append(tag)
         attrs = dict(attrs)
+        if tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
+            level = int(tag[1])
+            if level > self.heading_level + 1:
+                self.errors.append(f"{self.path}: skipped heading level before {tag}")
+            self.heading_level = level
+        if tag == "source" and "srcset" in attrs:
+            for candidate in attrs["srcset"].split(","):
+                self.links.append(candidate.strip().split()[0])
         if "id" in attrs:
             if attrs["id"] in self.ids:
-                errors.append(f"{self.path}: duplicate id {attrs['id']}")
+                self.errors.append(f"{self.path}: duplicate id {attrs['id']}")
             self.ids.add(attrs["id"])
         if tag == "img" and "alt" not in attrs:
-            errors.append(f"{self.path}: missing image alt attribute")
+            self.errors.append(f"{self.path}: missing image alt attribute")
         if tag == "meta" and attrs.get("property") == "og:image":
             self.links.append(attrs["content"])
         if tag == "link" and attrs.get("rel") == "canonical":
@@ -54,13 +64,20 @@ class Page(HTMLParser):
             self.in_header = False
 
 
-for name in ("atom.xml", "sitemap.xml"):
-    ElementTree.parse(root / name)
+feed = ElementTree.parse(root / "atom.xml")
+entries = feed.findall("{http://www.w3.org/2005/Atom}entry")
+if not entries:
+    errors.append("Empty Atom feed")
+sitemap = ElementTree.parse(root / "sitemap.xml")
+locations = {url.text for url in sitemap.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
+if not locations or "https://codingfearlessly.com/404.html" in locations:
+    errors.append("Empty sitemap or indexed 404 page")
 
 for path in root.rglob("*.html"):
     if path.is_relative_to(root / "static"):
         continue
     page = Page(path)
+    errors.extend(page.errors)
     if not page.redirect:
         if page.main_navs != 1:
             errors.append(f"{path}: expected one main navigation")

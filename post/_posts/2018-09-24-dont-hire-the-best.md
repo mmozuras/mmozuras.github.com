@@ -13,7 +13,7 @@ We've been hiring a lot this year at Vinted. Our hiring pipeline has multiple st
 
 This was met with positive reactions. It feels great to be part of this self-selected group called Vinted. My first reaction was also positive. We work hard to select the right candidates, and this 1.89% number is an expression of that.
 
-### The Best
+## The Best
 
 We're not alone. "Hire the best" is common advice for startups and established companies alike. Freelancing platforms like FreeUp and Toptal proudly declare that they help identify the best. [FreeUp claims that they select top 1% of applicants](https://freeeup.com/top-1-percent-online-freelancers/). [Toptal claims top 3%](https://www.toptal.com/top-3-percent).
 
@@ -21,7 +21,7 @@ Who are those "best"? For one, they are the best out of those who applied or wer
 
 Trying to find the perfect candidate might also prolong the hiring process. [Purple squirrel](https://en.wikipedia.org/wiki/Purple_squirrel) is used to describe a candidate, who perfectly fits a long list of a job's requirements. Over-specification of the requirements makes these perfect candidates as challenging to find as purple squirrels.
 
-### Anyone
+## Anyone
 
 > There are no "best people" in the market, the best people for you are always the ones you train yourself.
 > -- Jack Ma
@@ -36,7 +36,7 @@ Companies themselves change. I've worked at three different versions of Vinted. 
 
 "Anyone can be" is true for any position. Anyone can be a product manager. Anyone can be a designer. Anyone can be a CEO. Anyone can be anything. Just not anything at once. All it takes is a willingness to learn, appropriate training and time.
 
-### Time
+## Time
 
 I don't actually hire software developers from the street. We have a list of requirements for candidates. Not to ensure that we hire the best. They guarantee that the training takes months instead of decades. A requirement should be put on a list because it identifies something that requires a lot of time to learn. Or something that the company is not able to currently teach.
 
@@ -44,7 +44,7 @@ We don't put things that are relatively easy to learn under requirements for can
 
 The team itself needs to be ready to train a new person. That's why the right mix of people is essential. A team that consists of only experienced software developers can become stale. While the opposite situation lacks someone to train the junior developer to become effective at their job. Great teams create great things, not great individuals.
 
-### What would it take?
+## What would it take?
 
 "Is this person the best?" is not a useful question to ask when evaluating a candidate. A better question is: "what would it take for this person to become effective in this team?".
 

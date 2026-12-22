@@ -1,0 +1,6 @@
+{% assign small_path = '/assets/images/small/' | append: page.background | append: '.jpg' %}
+{% assign small = site.static_files | where: "path", small_path | first %}
+<picture>
+  {% if small %}<source media="(max-width: 640px)" srcset="{{ small.path }}">{% endif %}
+  <img class="{{ include.class }}" src="/assets/images/{{ page.background }}.jpg" alt="" fetchpriority="high">
+</picture>

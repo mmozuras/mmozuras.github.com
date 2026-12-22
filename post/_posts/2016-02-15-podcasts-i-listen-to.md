@@ -24,11 +24,11 @@ I listen to all episodes of the podcasts here. Mostly because they are amazing.
 
 * [Dan Carlin's Hardcore History](//dancarlin.com/hardcore-history-series/) can require a ton of patience. Something like four episodes per year is not much. But each is 3-4 hours long, masterfully narrated and leaves wanting more at the end.
 
-* [Common Sense with Dan Carlin](//dancarlin.com/common-sense-home-landing-page/) offers a unique perspective on social and political topics in captivating style.
+* [Common Sense with Dan Carlin](https://www.dancarlin.com/common-sense/) offers a unique perspective on social and political topics in captivating style.
 
 * [Filmspotting](//filmspotting.net/). If you've read my [yearly summary](/2016/01/12/year-2015/), you know that I'm a bit of a cinephile.
 
-* [Software Engineering Daily](//softwareengineeringdaily.com/category/podcast/) is the newest addition. Can't say much about it, but hope for it to earn a permanent place on this list.
+* [Software Engineering Daily](https://softwareengineeringdaily.com/) is the newest addition. Can't say much about it, but hope for it to earn a permanent place on this list.
 
 ## Most
 

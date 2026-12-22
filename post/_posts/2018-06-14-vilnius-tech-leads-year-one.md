@@ -8,7 +8,7 @@ excerpt_separator: <!--more-->
 
 <!--more-->
 
-### Backstory
+## Backstory
 
 I became a Head of Engineering almost three years ago. Other Vinted's developers voted me unanimously into the role. I appreciated and still appreciate the show of confidence. At the time I had no idea what I was getting into and how different it will be from writing code.
 
@@ -22,7 +22,7 @@ I eventually found the [LeadDev](https://theleaddeveloper.com) conference. I've 
 
 LeadDev was amazing. I wanted to replicate that experience in Vilnius. The idea to build a meetup focused on tech leadership was born. It took me a year to go from "this would be a great thing" to "ok, no one else will do, I want it, I'll kickstart it." I've found in confidence in the fact that I've co-started another meetup group once (that's [VilniusJS](http://vilniusjs.lt)).
 
-### Vilnius Tech Leads
+## Vilnius Tech Leads
 
 [The first meetup](https://www.meetup.com/Vilnius-Tech-Leads/events/tlmqsnywmbcc/) was a doozy. Especially all the preparation and nerves thinking "how will it go?". Afterward, I ended up being very happy with how it went. We managed to get a great speaker group by asking each of them to speak five minutes about what the statement "leadership is something you learn, not something you're born with" means to them. The meetup itself garnered a lot of interest.
 
@@ -32,7 +32,7 @@ I believe that by improving tech leadership in Vilnius, there will be a positive
 
 The popularity of Vilnius Tech Leads meetup group shows a need. A lot of people want to learn more about tech leadership.
 
-### Learnings
+## Learnings
 
 While I learned a lot about tech leadership due to Vilnius Tech Leads, there are also a few things I've learned about building this community.
 
@@ -42,7 +42,7 @@ I remember how hard it was to find speakers for VilniusJS. With Vilnius Tech Lea
 
 We did an excellent job with marketing too. At one point, I thought that we might be over-communicating, but no one ever reprimanded us for that. We posted at least one message on social networks each month about the meetup.
 
-### Thanks
+## Thanks
 
 You've probably noticed that I've switched from writing "I" to "we" when I started writing about the meetup itself. That's because there are a lot of people who make Vilnius Tech Leads possible.
 
@@ -54,6 +54,6 @@ Everyone in the community. Vilnius Tech Leads [is not a place](http://marvel.com
 
 And last, but not least - [meetup.com](https://www.meetup.com) platform. It makes the whole experience of organizing a meetup much much easier.
 
-### Future
+## Future
 
 Vilnius Tech Leads will be back in September. The goal stays the same: Building a community of tech leads and improving tech leadership in Vilnius. I look forward to an incredible second year!

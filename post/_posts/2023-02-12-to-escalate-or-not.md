@@ -13,7 +13,7 @@ excerpt_separator: <!--more-->
 
 Escalations as a topic have been on my mind for some time now. In this blog post, I try to outline how I think about escalations and deduce when they are productive and when they are not.
 
-### Escalations
+## Escalations
 
 The word "escalate" has many meanings in various different contexts. In this blog post, the context is business and organizations. Escalating a problem means getting someone from the upper management involved to help solve the problem.
 
@@ -32,7 +32,7 @@ There are at least a couple of different versions of escalations possible in the
 
 In the third example, the escalation could continue if the directors cannot agree. The escalations could potentially continue until they reach a single leader for both management lines, which could even be the CEO.
 
-### Clean Escalations
+## Clean Escalations
 
 With the escalations defined, let's go into what kind of escalations are productive. For the rest of the blog post, I'll focus primarily on the disagreements between multiple people. While the example of the person needing support from their direct manager is also an escalation, it is not as interesting to explore further as the escalations involving multiple people.
 
@@ -52,7 +52,7 @@ So, instead, what makes for an effective escalation? [Clean escalations](//huffp
 
 Writing a document together is not all it takes, of course. The escalation discussion afterward with the manager needs to be productive. The manager needs to understand the situation and create clarity with a decision. As someone who's been the manager in those situations, I recognize it's not always easy. In some cases, I can understand and sympathize with both sides of the argument. In those cases, I try to remember the cost of my indecision to the team and reason towards a principled model for my decision.
 
-### Fundamental Reason
+## Fundamental Reason
 
 Clean escalations seem like a lot of work. Some even see all escalations as unacceptable, disliking the idea of highlighting the inability to agree to their boss. Why do disagreements happen in an organization? Is there a way to prevent the need for escalations?
 
@@ -66,7 +66,7 @@ When people disagree, they disagree because something is not clear. The proactiv
 
 Proactively creating clarity requires effort. It's impossible to create 100% clarity. Nor should it be the goal. Some things will be left unclear. The team should figure some things out themselves. Escalations are one way how managers find out about the need for more clarity.
 
-### Finding Balance
+## Finding Balance
 
 Imagine two extremes. One manager tells the team never to escalate the disagreements and that the team should always try to solve the disputes themselves. The other manager expects the disagreements to be escalated any time it takes longer than 5 minutes of discussion.
 
@@ -80,6 +80,6 @@ There are some additional caveats to consider. In some cases, the disagreements 
 
 Practically, there is no need to estimate the total time investment. In most cases, the answer will be intuitively clear. People in a disagreement can usually gauge how far apart they are and whether they can realistically resolve the dispute within a reasonable time frame. Thus the guidance from the manager should be pretty simple: "if you can't resolve the disagreement in a reasonable time frame, bring it to me."
 
-### Summary
+## Summary
 
 Escalations are a valuable tool for organizations to discover a lack of clarity and to create clarity. It's an essential tool in the toolbox but easily misused. Escalating and doing so [cleanly](//triviamconsulting.com/post/conflict-kills-productivity-clean-escalation-can-be-the-answer) will increase clarity, create a swifter organization, and reduce the risk of damaged relationships.

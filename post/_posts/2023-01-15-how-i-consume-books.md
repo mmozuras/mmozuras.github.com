@@ -20,15 +20,15 @@ I rarely read paper books. The paper books I've read during the last few years w
 
 My choice to consume books on [Kindle](//en.wikipedia.org/wiki/Amazon_Kindle) and [Audible](//audible.com) is purely a choice of convenience. The lag between buying a book and reading the first page is less than a minute with a digital book. It does mean that most of the books I read are in English (while my native tongue is Lithuanian). I started consistently reading books in English around 2007. I was slow at first and often relied on a dictionary. It took a couple of years to feel comfortable reading books in what is a foreign language for me.
 
-### Priority
+## Priority
 
 Because I enjoy it, I make reading a priority. I consistently choose to consume books instead of doing something else. As an example, I chose books over lectures during my student years. There were quite a few classes where, instead of listening to the professor, I was reading something from [Jeff Atwood's recommendations](//blog.codinghorror.com/recommended-reading-for-developers/). I see it as a privilege that I'm able to prioritize reading. Not everyone can allocate time each day to consume books.
 
 I read both fiction and non-fiction books. With fiction, my most common choice is sci-fi or fantasy. Earlier in life, the latter was more common than the former. These days, it's the other way around - sci-fi is consistently my top choice as a genre.
 
-I choose to consume that I believe I'll enjoy, and I use [Goodreads](//.goodreads.com) for discovery. I mostly avoid reading books that I _should_ read. Practically, this means that I've been reading mostly contemporary writing and very few so-called "classics."
+I choose to consume that I believe I'll enjoy, and I use [Goodreads](https://www.goodreads.com/) for discovery. I mostly avoid reading books that I _should_ read. Practically, this means that I've been reading mostly contemporary writing and very few so-called "classics."
 
-### Kindle
+## Kindle
 
 Reading on my Kindle is my preferred way of consuming books. I have owned my current Kindle since 2015. It's a Paperwhite with a built-in light. It continues to serve me well, despite being eight years old. I've been using e-readers since 2008 when I bought a [Sony Reader](//en.wikipedia.org/wiki/Sony_Reader). I switched to the Amazon ecosystem with my first Kindle in 2012.
 
@@ -40,7 +40,7 @@ I bring my Kindle when I travel. In addition to reading before bedtime, I also r
 
 Others, who observe me read, tell me that I'm pretty fast as a reader. While it's secondary, I'm convinced it contributes to my preference and enjoyment of consuming stories and information through words on a page. I'm aware there are ways to [increase one's reading speed](//en.wikipedia.org/wiki/Speed_reading), but I haven't researched or tried them myself.
 
-### Audible
+## Audible
 
 I also listen to books via Audible. While I prefer my Kindle, audiobooks have their conveniences. I can consume books while walking to work, cooking, and exercising. I don't always choose books in these instances. I also listen to podcasts and music.
 
@@ -48,7 +48,7 @@ Not every book works for me equally well in an audio format. I found memoirs and
 
 To be fair, I haven't tried every genre as audio. Your experience might be wary.
 
-### Epilogue
+## Epilogue
 
 If I have to summarize, my tips for those wanting to read more are rather simple: learn to enjoy reading and read what you enjoy. There are more books written than ever before in human history. I'm sure there's a book that everyone can enjoy. Making reading a priority will then flow naturally from your enjoyment.
 

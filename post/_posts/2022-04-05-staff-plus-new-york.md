@@ -14,7 +14,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
 
 ------
 
-### [Silvia Botros](//twitter.com/dbsmasher), <i>Being a principal engineer. The world is your oyster.</i>
+## [Silvia Botros](//twitter.com/dbsmasher), <i>Being a principal engineer. The world is your oyster.</i>
 
 - Traditional move for a long while was to go from senior engineer to a manager
   - Managers assumed that those who can do could also teach
@@ -36,7 +36,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
   - They exist from real scar tissue, don't dismiss them
   - You run the risk of losing touch with how the team works: be with the team and be involved
 
-### [Ryan Harter](//twitter.com/harterrt) , <i>Strategies for focusing on the Most Important Thing</i>
+## [Ryan Harter](//twitter.com/harterrt) , <i>Strategies for focusing on the Most Important Thing</i>
 
 - Bad defaults: prioritization by inertia, decibels or guilt
 - The ritual: empty your inbox, reflect on the last week, <i>choose</i> your work
@@ -51,7 +51,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
   - What do you take home at the end of the week?
   - What would change everything?
 
-### [Amy Unger](//twitter.com/cdwort), <i>Starting a new job as a Staff+</i>
+## [Amy Unger](//twitter.com/cdwort), <i>Starting a new job as a Staff+</i>
 
 - Seven key questions that help figure it out
 - 1: Why were you hired?
@@ -76,14 +76,14 @@ I'm in New York for a different conference organized by LeadDev happening the sa
   - If it's unclear to you as a new joiner, it's likely unclear to someone more junior
 - 7: When do you know <i>enough</i>?
 
-### [Michelle Bu](//twitter.com/hazelcough), <i>Lifecycle of an API design</i>
+## [Michelle Bu](//twitter.com/hazelcough), <i>Lifecycle of an API design</i>
 
 - Write the quickstart guide: akin [to writing the press release](//productplan.com/glossary/working-backward-amazon-method/)
 - Model the domain: [the heart of software is its ability to solve domain-related problems for its user](//goodreads.com/book/show/179133.Domain_Driven_Design)
 - Package the model
 - Test and iterate: build a lot of integrations, identify friction, and remove friction
 
-### [Katie Sylor-Miller](//twitter.com/ksylor), <i>Moon to Mars: Planning and executing for the long term</i>
+## [Katie Sylor-Miller](//twitter.com/ksylor), <i>Moon to Mars: Planning and executing for the long term</i>
 
 - The Architect's dilemma: how do you plan, execute, and get buy-in for large-scope projects?
 - Example story: the PWA (Progressive Web Apps) Project
@@ -101,7 +101,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
   - Think about tradeoffs in both the short- and long-term
   - Use data to drive decisions
 
-### [Mattie Toia](//twitter.com/fiftyvolts), <i>Getting to Commitment: Tackling broad technical problems in large organizations</i>
+## [Mattie Toia](//twitter.com/fiftyvolts), <i>Getting to Commitment: Tackling broad technical problems in large organizations</i>
 
 - Know your goal: the first person you convince is yourself
 - Focus on values: tap into the deeper meaning
@@ -109,7 +109,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
 - Present the progress: it's an opportunity to define success
 - Open your mind: to the ideas of others
 
-### [J. Bobby Dorius](//twitter.com/BobbyD_FL), <i>Solving inefficiency challenges at Datacenter scale</i>
+## [J. Bobby Dorius](//twitter.com/BobbyD_FL), <i>Solving inefficiency challenges at Datacenter scale</i>
 
 - As an SRE, I don't want to be PAGED because we didn't plan for capacity
 - [Twitter runs their own data center](//blog.twitter.com/engineering/en_us/topics/infrastructure/2017/the-infrastructure-behind-twitter-scale), including building their hardware
@@ -117,7 +117,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
 - Dividing up compute and storage workload at the socket level
 - 9-figures in CAPEX savings: small innovative change with tens of thousands of servers
 
-### [Leslie Chapman](//twitter.com/LeslieAChapman), <i>Becoming an influencer (no selfies required)</i>
+## [Leslie Chapman](//twitter.com/LeslieAChapman), <i>Becoming an influencer (no selfies required)</i>
 
 - How to influence without having direct reports and budgets?
 - Name recognition is one way to recognize influencers: Kim Kardashian, Paris Hilton
@@ -128,7 +128,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
 - Listen, aggregate, give credit and create something greater than the individual parts
 - We need to be the people to help the next generation.
 
-### [Alice Li](//twitter.com/AliceLiCode), <i>Accessibility and why everything old is new again</i>
+## [Alice Li](//twitter.com/AliceLiCode), <i>Accessibility and why everything old is new again</i>
 
 - ADA Ramps as example for ["solve for one, extend to many"](//microsoft.com/design/inclusive/)
 - [Semantinc HTML elements](//w3schools.com/html/html5_semantic_elements.asp) are important not only for developers, but for readers as well
@@ -136,7 +136,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
 - Dark Mode is the native environment for screens: energy-efficient, ergonomic, accessible
 - Respect user preferences: the right thing to do might not be the most popular one
 
-### [Scott Triglia](//twitter.com/scott_triglia), <i>Driving clarity in ambiguous projects</i>
+## [Scott Triglia](//twitter.com/scott_triglia), <i>Driving clarity in ambiguous projects</i>
 
 - Ambiguous projects can be ambiguous for different reasons: unclear requirements, complex plans, complicated team dynamics
 - Before the project begins
@@ -159,7 +159,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
   - If the project leader is panicking, everyone else will start panicking too
   - Allowing yourself to bend and adjust with pressure means you won't break
 
-### [John Riviello](//twitter.com/JohnRiv), <i>The art & science of decision buy-in</i>
+## [John Riviello](//twitter.com/JohnRiv), <i>The art & science of decision buy-in</i>
 
 - How to decide, and who will decide?
   - There are many ways to decide: democracy, meritocracy, autocracy
@@ -170,13 +170,13 @@ I'm in New York for a different conference organized by LeadDev happening the sa
   - The person responsible for final judgment shouldn't form an opinion beforehand
   - Disagreement should be thought of as valuable information
 - [Analytic hierarchy process (AHP)](//en.wikipedia.org/wiki/Analytic_hierarchy_process): goal, criteria, alternatives
-  - [Worked-through example showing the use of AHP](//en.wikipedia.org/wiki/Analytic_hierarchy_process_–_leader_example)
+  - [Worked-through example showing the use of AHP](https://en.wikipedia.org/wiki/Analytic_hierarchy_process_%E2%80%93_car_example)
   - Discussions might be more important than the numbers themselves
   - [AHP Tool created by John](//comcastsamples.github.io/ahp-tool/)
 - [Nemawashi](//en.wikipedia.org/wiki/Nemawashi): a semi-formal consensus-building procedure
   - [Make the decisions slowly, execute them quickly](//intenseminimalism.com/2020/nemawashi-a-key-leadership-skill-to-foster-a-healthy-work-environment/)
 
-### [Bryan Liles](//twitter.com/bryanl), <i>Building a better bridge</i>
+## [Bryan Liles](//twitter.com/bryanl), <i>Building a better bridge</i>
 
 - Pro tip: alliteration is awesome
 - When instead of a road, a swamp is all around you: congrats, you've become a staff engineer
@@ -186,7 +186,7 @@ I'm in New York for a different conference organized by LeadDev happening the sa
 - We can only control the inputs, but not the outputs
 - [Simon Sinek: The Golden Circle](//simonsinek.com/commit/the-golden-circle)
 
-### [David Daly](//twitter.com/DavidDaly44), <i>Leveraging your peers as a Staff Plus Engineer: Building peer groups</i>
+## [David Daly](//twitter.com/DavidDaly44), <i>Leveraging your peers as a Staff Plus Engineer: Building peer groups</i>
 
 - Keep it lightweight when starting to build a community of peers
 - Get the scope right: both too few and too many people won't work

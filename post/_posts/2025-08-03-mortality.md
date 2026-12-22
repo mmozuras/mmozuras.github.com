@@ -10,7 +10,7 @@ As with any other blog post, I write this for myself, first and foremost. Puttin
 
 <!--more-->
 
-### Faith
+## Faith
 
 I recall the shift. It happened sometime in my early teenage years. Before then, I was religious. Christianity gave me a warm answer to a cold question: what happens when we die?
 
@@ -26,7 +26,7 @@ That realization struck with the kind of force that only teenage angst can carry
 
 My family did not have an immediate chance to react to my change. I kept it to myself, continuing to engage in religious events and traditions. I only became outwardly atheistic several years later.
 
-### Fury
+## Fury
 
 In my later teenage years and early adulthood, I went through a phase of righteous anger. Looking back, it was definitely partly driven by my earlier experience and the pain I felt.
 
@@ -36,7 +36,7 @@ For a year or two, I was annoyingly fierce in my atheism. I wanted debates. I wa
 
 I've since mellowed. I now recognize that my anger probably closed more doors than it opened. I still identify as an atheist, but I don't feel like I have to convince anyone else.
 
-### Risk
+## Risk
 
 This experience with faith, among other things, led me to be very cognizant of my mortality.
 
@@ -48,7 +48,7 @@ One of the most intense experiences I've ever had was riding a hot air balloon w
 
 I'm generally quite risk-averse. While some say ['YOLO'](https://en.wikipedia.org/wiki/YOLO_(aphorism)) (you only live once) as a way to signal the need to try new things, for me, it carries a different meaning. YOLO means savouring life and not taking stupid risks. None of the extreme sports - climbing, jumping, diving, gliding, or mountaineering - is of any interest to me.
 
-### Now
+## Now
 
 I don't have to be somewhere elevated to be reminded of my mortality. It can also happen in silent moments. There were instances when I got teary-eyed in blissful moments with my wife, after being hit with the realization that someday this would be no more.
 
@@ -60,7 +60,7 @@ Another trigger for my thoughts on mortality is [my son](/march-4). He's five mo
 
 I don't want to leave. That's the hard truth. I don't want there to be a time when I am no longer. Thinking deeply about the moment when I'll cease to exist is intensely painful. Even writing this is painful, but maybe writing will help.
 
-### Positive
+## Positive
 
 All of this is affected by the fact that I'm genuinely happy and fulfilled in life. I have a loving family, meaningful work, the luxury of learning and experiencing new things, and very few things to truly worry about. I'm [lucky](/lucky). Absurdly lucky, even, to be able to write that. If I weren't as fortunate, I might not cling to life as much as I do.
 

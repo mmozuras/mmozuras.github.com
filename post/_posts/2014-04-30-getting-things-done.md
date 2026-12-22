@@ -20,7 +20,7 @@ I will start by listing rules for dealing with my three main channels of informa
 
 Taking control of them is half the battle. Efficient management of incoming information leads to having more time for other important matters.
 
-### Email
+## Email
 
 Apply the [Inbox Zero](http://inboxzero.com/) philosophy to email. The number of emails in your inbox is the number of tasks that have to be done. I deal with them the following way:
 
@@ -34,10 +34,10 @@ Apply the [Inbox Zero](http://inboxzero.com/) philosophy to email. The number of
 It's an awesome feeling to see 0 emails in your inbox! Further tips:
 
 * [Gmail Meter](http://gmailmeter.com/) provides weekly reports on the number of received/replied emails. The goal is to have these numbers decrease over time :-)
-* [Send and Archive](http://www.webmonkey.com/2012/12/gmails-send-and-archive-feature-graduates-from-gmail-labs/) saves you two extra clicks when you want email to be sent and archived.
+* [Send and Archive](https://gmail.googleblog.com/2011/05/how-to-set-up-gmail-to-power-through.html) saves you two extra clicks when you want email to be sent and archived.
 * [Undo my sent email](https://support.google.com/mail/answer/1284885?hl=en) will save your ass dozens of times!
 
-### GitHub
+## GitHub
 
 At [Vinted](//vinted.com) we use GitHub for project hosting, bug tracking and most of our internal discussions. That's a lot of information to deal with.
 
@@ -49,7 +49,7 @@ After opening a notification, always respond immediately. Otherwise, it will jus
 
 Apply the Inbox Zero philosophy to notifications, just as you do with emails :-)
 
-### Meetings
+## Meetings
 
 Try to minimize the number of meetings whenever possible. While it does take time getting used to, I prefer Skype instead of face-to-face meetings with people outside of the office. Time spent driving could be spent doing something else.
 
@@ -59,7 +59,7 @@ Keep public meeting notes in GitHub and review them before related meetings. If 
 
 Choose a calendar that syncs with your phone to always be aware of what's going on.
 
-### OmniFocus
+## OmniFocus
 
 [OmniFocus](//www.omnigroup.com/omnifocus) is simply an advanced to-do list. You can create your own projects and break them down into tasks with deadlines.
 
@@ -77,7 +77,7 @@ I always try to begin task descriptions with a verb, e.g. "call the garage to ar
 
 OmniFocus is also great for seeing how many things are "hanging" and if I have too many deadlines looming, I can stay professional, postpone some of them and inform people in advance, rather than just being "super busy in silence".
 
-### Skype, Facebook, Phone, Social networks
+## Skype, Facebook, Phone, Social networks
 
 I have turned off all notifications from all services that can ping me (including SMS and call ringtones on my phone). I have configured Skype to never ping and be silent. I also rarely return missed calls, since I don't want people to think that they can reach me anytime they want to. If something is urgent, they will call again or write an email. My goal is to minimize the number of incoming/outgoing calls from my phone. I have around 10 calls per day - this is already too many for me.
 
@@ -85,13 +85,13 @@ I want to choose what I do by myself, not let someone decide. I usually have ver
 
 The fastest way to reach me is email.
 
-### Browser
+## Browser
 
 If you suffer from the problem of "too many tabs in my browser", this will be helpful for you.
 
 I use Google Chrome with the [Tab Wrangler](https://chrome.google.com/webstore/detail/tab-wrangler/egnjhciaieeiiohknchakcodbpgjnchh?hl=en) extension that automatically closes tabs that are inactive for longer than X minutes (30 minutes in my case). It cleans up my browser tabs very well, so that I never even notice that some tabs were closed, meaning that if a tab is inactive for more than 30 minutes, it's really not that important for me anymore.
 
-### On the whole
+## On the whole
 
 This allows me to:
 
@@ -100,7 +100,7 @@ This allows me to:
 * Get more things done.
 * Do not keep thousands of things in my head and leave all of them to my software :) Life becomes a whole lot easier then.
 
-### Priorities
+## Priorities
 
 Basically, my work priorities are the following:
 

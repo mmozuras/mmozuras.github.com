@@ -8,7 +8,7 @@ I've seen other leaders state or imply, "Don't bring me problems; bring me solu
 
 <!--more-->
 
-### Origin
+## Origin
 
 While writing this blog post, I attempted to research the origins of this management approach. I suspected it arose in specific valuable contexts and was later misapplied more broadly - but I found no clear origin.
 
@@ -19,7 +19,7 @@ I found famous leaders like Margaret Thatcher and Teddy Roosevelt being attribut
 
 I also found some speculation that the mantra "bring me solutions" might be related to Henry Ford. While I can imagine how the solutions-not-problems could be connected to the high labour environment of that time, I found no substantial proof that it originated there.
 
-### Implicit
+## Implicit
 
 A manager doesn't need to explicitly say, "Bring me solutions", for the mindset to take hold. A manager's indirect actions can unintentionally send the same message.
 
@@ -27,7 +27,7 @@ The implicit signals can take many forms. A manager who consistently praises ind
 
 All of these examples can signal that coming forward with an unresolved problem is discouraged. Team members quickly learn what their managers value based on who gets recognized, rewarded, or given opportunities. If bringing solutions is perceived as the path to success, people will naturally follow suit.
 
-### Upside
+## Upside
 
 I'll address the downsides of solutions-not-problems below, but there are situations in which the approach of solutions-not-problems can be effective.
 
@@ -43,7 +43,7 @@ A solutions-not-problems approach can genuinely feel empowering to the team. A m
 
 Yet, while this approach works in some cases, it also carries serious downsides.
 
-### Downside
+## Downside
 
 Over time, managers who, either explicitly or implicitly, discourage problems from bubbling upwards become disconnected from the very things they should understand deeply.
 
@@ -59,7 +59,7 @@ Poorer decisions. Managers exist not only to delegate; managers also need to sup
 
 Issues festering. When the team is reluctant to bring problems forward, minor issues may fester into much bigger ones. The earlier a problem is shared, the easier it is to solve.
 
-### Balance
+## Balance
 
 So what's a better approach?
 

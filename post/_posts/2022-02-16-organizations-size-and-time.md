@@ -8,7 +8,7 @@ This blog post was born out of a question I've asked myself. The question was "d
 
 <!--more-->
 
-### CEOs Don't Steer
+## CEOs Don't Steer
 
 One article I love to reference on the topic I tackle in this blog post is the serious parody [CEOs Don't Steer](//ribbonfarm.com/2017/11/09/ceos-dont-steer/) by [Venkatesh Rao](https://twitter.com/vgr):
 
@@ -20,7 +20,7 @@ Orientation locking is the same as setting long-term objectives. A CEO sets the 
 
 CEO steering is an expensive proposition. It becomes more costly the larger organization becomes. Each time new company objectives are set, the whole organization has to reorient itself towards the new target. People have to grasp the new direction and agree among themselves on what they'll have to work on to push themselves towards that direction. Netflix's example is a potent one on the potentially extreme cost of steering: the whole business lines can be shut down, people change and lose their jobs.
 
-### Person
+## Person
 
 The extreme opposite of a big company is a single person. A single person can change direction more easily. The cost is still there, and the momentum is still lost. But it's comparatively small. If I decide to change my personal objectives for this year, I can pretty much start gaining momentum towards the new objectives the next day.
 
@@ -28,7 +28,7 @@ These extreme examples help us start forming a model for how to think about sett
 
 The cost translates into time. If the cost to change direction is high, the direction has to be set and held for the long term. A single person can still set the target for the long term. It's helpful to figure out where you want to end up in 5 years and change your daily behaviors accordingly. But the big companies don't have that choice. A big company can't change direction every day; it's too expensive.
 
-### Teams
+## Teams
 
 Not to say that there isn't value in changing direction. Quite the opposite. Each day we learn new information. We can use that information to reorient ourselves and our targets. This idea meshes well with how teams work in many technology companies.
 
@@ -36,7 +36,7 @@ Many software development teams worldwide work in one to four-week iterations (a
 
 The challenge for a larger software development organization is locking the high-level direction while maintaining team-level agility. While it's not the focus of this article, _how_ to set direction is also essential. When the direction becomes a set of detailed instructions, there's a risk of losing the team-level agility.
 
-### Time & Number of People
+## Time & Number of People
 
 I've established that a single person can change direction every day, while the leaders of big companies have to look towards the long-term. The next thing to figure out for our model is the relationship between time and the number of people in the organization.
 
@@ -50,7 +50,7 @@ This suggest the relationship can be represented with a power curve:
   </a>
 </div>
 
-### Layers
+## Layers
 
 I've mainly focused on how different organizations will choose different time horizons. But the same is true for different layers (teams, teams of teams, the whole company) of a specific organization. Different layers of an organization will choose the right time horizons for that particular layer.
 
@@ -64,7 +64,7 @@ With that in mind, generally, each layer of an organization will be further alon
   </a>
 </div>
 
-### Trade-offs
+## Trade-offs
 
 Each organization is different, and the curve's steepness will be different. Suppose the organization operates in a highly-competitive new field, where there are a lot of opportunities to learn further information. In that case, it might want to maintain a 6-month direction, even when the organization grows into thousands of people. An organization in a more established field might want to set a 6-year direction. There is no perfect solution that applies to every organization.
 

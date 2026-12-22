@@ -13,7 +13,6 @@ permalink: /:title
 exclude:
   - README.md
   - Rakefile
-  - assets/sass
   - script
 
 sass:

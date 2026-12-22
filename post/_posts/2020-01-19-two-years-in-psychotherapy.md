@@ -14,7 +14,7 @@ I've started going to therapy to find help for a particular issue. I wanted help
 
 My therapist was recommended to me by two completely different people. I got fortunate. I found it easy to be open with her. When the relationship got more established, I was able to share jokes and laugh with her. Based on my conversations with friends, not everyone gets as lucky with their therapists on the first try. If you didn't find the right therapist for you on the first try, that's common.
 
-### Wednesday
+## Wednesday
 
 I would go to therapy on Wednesdays. At first, I would go after work. But that was not working perfectly. You see, my job as Head of Engineering requires me to participate in a lot of meetings. Another, albeit therapeutic, 1:1 meeting in the evening would find me, an introvert, sometimes too drained to be ready for full participation.
 
@@ -24,7 +24,7 @@ I would finish work and walk to therapy. On my way, I would think through the th
 
 During the therapy session, not surprisingly, I would be the one talking most of the time. My therapist would engage me with open-ended questions and, occasionally, observations. The session would take 50 minutes. I would leave having learned more about myself.
 
-### Myself
+## Myself
 
 I came in wanting help with my previous relationship. I got much more than that.
 
@@ -38,7 +38,7 @@ I accept myself more fully. I understand that accepting myself doesn't mean that
 
 One of the books I've read the previous year is [David Goggins' "Can't Hurt Me"][cant hurt me]. I wrote [a concise review][review] for it. It responds to the book's quote "I hope you're ready, it's time to go to war with yourself" with a short "I recommend therapy". You might read this review as a joke, but my recommendation is genuine. Instead of fighting yourself, I see understanding and accepting yourself as a superior path.
 
-### Tools
+## Tools
 
 Therapy has also been useful for my work-life. Work is full of relationships I can now engage in more fully. I understand myself and others better.
 

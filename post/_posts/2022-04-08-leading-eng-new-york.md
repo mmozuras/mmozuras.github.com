@@ -12,7 +12,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 
 ------
 
-### [Meri Williams](//twitter.com/Geek_Manager), <i>Career vectors - CTO flavors: Mixing & matching skillsets</i>
+## [Meri Williams](//twitter.com/Geek_Manager), <i>Career vectors - CTO flavors: Mixing & matching skillsets</i>
 
 - Meri's journey: code, systems, architecture, processes, people, teams, systems of systems
 - The jobs of technical leaders, and the skills of those leaders, will be good across different vectors:
@@ -31,7 +31,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - The proportion of "general executive" skill set tends to grow with company size & complexity
 - Don't try to make everyone equally generalist - if you try, everyone will become just equally mediocre
 
-### [Yvette Pasqua](//twitter.com/lolarobot), <i>Engineering leadership with a little help from my friends</i>
+## [Yvette Pasqua](//twitter.com/lolarobot), <i>Engineering leadership with a little help from my friends</i>
 
 - Sustainable networking nurtures community, motivation, growth
 - Growing your network can feel scary, but we should strive for sustainable and fulfilling
@@ -44,7 +44,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
   - Step2: what are your networking options? (coffees, day-time get-togethers, tech meetups)
   - Step3: what problems to solve? (should combine with what gives you energy)
 
-### [Charity Majors](//twitter.com/mipsytipsy), <i>Great engineers are made by great engineering teams</i>
+## [Charity Majors](//twitter.com/mipsytipsy), <i>Great engineers are made by great engineering teams</i>
 
 - False: hire great engineers, and you'll create a great team
 - [Accelerate](//goodreads.com/book/show/35747076-accelerate) provides a way to measure high performing teams
@@ -52,7 +52,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - A team of all senior engineers is a WEAK team
 - A great team is made up of engineers who are ALL curious and motivated and challenged by their work
 
-### [Krishna Kannan](//twitter.com/kkannan03), <i>Aligning teams through allocations</i>
+## [Krishna Kannan](//twitter.com/kkannan03), <i>Aligning teams through allocations</i>
 
 - What happens when you do the wrong thing well?
 - When struggling with customer impact, you should look at what you're doing:
@@ -61,7 +61,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
   - Track alignment frequently
 - To make an impact: establish org-wide goals, build team-appropriate plans, reconcile those plans, adjust and align
 
-### [Nivia Henry](//twitter.com/Lanooba), <i>Living in the future: How leading leaders is a lot like time travel</i>
+## [Nivia Henry](//twitter.com/Lanooba), <i>Living in the future: How leading leaders is a lot like time travel</i>
 
 - We have to operate at a different plane of time than our directs: weekly, monthly, quarterly, annually
 - Managers of managers are typically at a quarterly/annual timeline
@@ -73,7 +73,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - Seamless navigation: you need to have a view of how the organization is performing and what is happening in the organization
 - Navigational tools: skills map for your team, org dashboard with key metrics
 
-### [Lara Hogan](//twitter.com/lara_hogan), <i>Intentional influence</i>
+## [Lara Hogan](//twitter.com/lara_hogan), <i>Intentional influence</i>
 
 - When we're trying to convince someone else, it's effortless if they speak the same language and care about the issue: that's rarely the case
 - Long road: convince them to see your point of view
@@ -86,7 +86,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - Influence is about ideas and finding the right solutions (instead of describing problems): "Our current vacation is outdated" versus "A new vacation policy would help us attract more talent"
 - A good tactic is to suggest an experiment, measuring the metrics that your stakeholders would care about
 
-### [Jason Wong](//twitter.com/attackgecko), <i>The tools of culture change</i>
+## [Jason Wong](//twitter.com/attackgecko), <i>The tools of culture change</i>
 
 - Peter Drucker, 2006: "[Culture](//en.wikipedia.org/wiki/Organizational_culture) eats strategy for breakfast"
 - [The book "The Changing Culture of a Factory"](//goodreads.com/book/show/3236396-the-changing-culture-of-a-factory) by Elliott Jaques was written in the 1950s
@@ -97,7 +97,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - Deterrence theory: swiftness (how fast you'll get caught), certainty (how likely), severity
   - Research has shown that swiftness and certainty are way more important than severity
 
-### [Swati Vauthrin](//twitter.com/suenacita1), <i>An Eng Leaders Intro on Understanding “the Business”</i>
+## [Swati Vauthrin](//twitter.com/suenacita1), <i>An Eng Leaders Intro on Understanding “the Business”</i>
 
 - [EBIDTA](//investopedia.com/terms/e/ebitda.asp): Earnings Before Interest, Taxes, Depreciation, and Amortization
 - Revenue is the money generated from normal business operations; it's essentially how your company makes money
@@ -106,7 +106,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - Budget: an estimation of revenue and expenses over a specified future period
 - [Imposter Syndrome](//en.wikipedia.org/wiki/Impostor_syndrome) is sometimes worse when learning about "the Business"
 
-### [Camille Fournier](//twitter.com/skamille), <i>Building aligned strategies</i>
+## [Camille Fournier](//twitter.com/skamille), <i>Building aligned strategies</i>
 
 - You're stuck in the middle between your team and people that want stuff from you
 - Strategic communication: create understanding, drive agreement, build trust
@@ -120,7 +120,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
   - Narrative objectives, measurable indicators: 3-5 objectives, 3-5 measures per objective
   - Inputs: current state of things (headcount, maintenance overhead, existing projects), variety of perspectives, a retrospective of what happened over the last cycle
 
-### [Michael Winslow](//twitter.com/michaelswinslow), <i>Getting buy-in for your transformation strategy</i>
+## [Michael Winslow](//twitter.com/michaelswinslow), <i>Getting buy-in for your transformation strategy</i>
 
 - Why a transformation is needed:
   - in response to a crisis
@@ -140,7 +140,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - Come up with our vision
 - Distribution & the financials
 
-### [Lee Matos Jr](//twitter.com/leematos), <i>Everyone can contribute: Make it so!</i>
+## [Lee Matos Jr](//twitter.com/leematos), <i>Everyone can contribute: Make it so!</i>
 
 - Have your Support Team contribute code
 - Blockers:
@@ -150,11 +150,11 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - Well-defined code review workflow is key ([InnerSourcing](//en.wikipedia.org/wiki/Inner_source))
 - Product engineers focus on product, support engineers focus on bugs
 
-### [Chad Carlson](//twitter.com/chadwcarlson), <i>Examples are hard: Prioritizing developer experience</i>
+## [Chad Carlson](//twitter.com/chadwcarlson), <i>Examples are hard: Prioritizing developer experience</i>
 
 - [Platform.sh](//platform.sh) takes care of your infrastructure — from hosting and technology to global deployment and support - so you're free to explore new ideas
 
-### [Laura Thomson](//twitter.com/lxt), <i>The places you'll go: how to keep learning in leadership</i>
+## [Laura Thomson](//twitter.com/lxt), <i>The places you'll go: how to keep learning in leadership</i>
 
 - You need to "keep current," but you have no time to focus
 - Why: make strategic technical decisions, know what to fund, maintain credibility, get a job, stay motivated
@@ -165,7 +165,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - How to learn: warm the cache, use your ears, train yourself to learn in sprints
 - Tips: listen to people at work and what they are excited about, try learning about an area you know nothing about, embrace your dilettante
 
-### [Maria Gutierrez](//twitter.com/mariagutierrez), <i>Healthy and effective leadership teams</i>
+## [Maria Gutierrez](//twitter.com/mariagutierrez), <i>Healthy and effective leadership teams</i>
 
 - Problems: misaligned priorities, duplication of work, a huge waste of effort, blocked from shipping, performance concerns, teams frustration
 - [The Advantage by Patrick Lencioni](//goodreads.com/book/show/12975375-the-advantage) and [the summary of the organizational health model from the book](//de7pikzj4hvyk.cloudfront.net/wp-content/uploads/2020/12/10141652/TheAdvantageModelandSummary.pdf)
@@ -176,7 +176,7 @@ This event is the first LeadDev organized affair aimed strictly at Director/VP/C
 - [Thanks for the Feedback by Douglas Stone & Sheila Heen](//goodreads.com/en/book/show/18114120)
 - Cadence of meetings: daily check-in, weekly tactical, monthly strategic, quarterly off-site review
 
-### [Phil Calçado](//twitter.com/pcalcado), <i>Don't try this at home. How to practice self-improvement as a senior leader</i>
+## [Phil Calçado](//twitter.com/pcalcado), <i>Don't try this at home. How to practice self-improvement as a senior leader</i>
 
 - The higher in the org chart you are, the less time/patience/experience your own manager will have to coach you
 - People hate being jerked around as leadership "learns more"

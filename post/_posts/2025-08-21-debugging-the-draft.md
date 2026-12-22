@@ -10,7 +10,7 @@ Crafting a blog post (or any longer article for that matter) from a blank page h
 
 <!--more-->
 
-### Editor
+## Editor
 
 Give me something that already exists - no matter how messy and wrong - and I can immediately start patiently refining it until perfection. Give me a blank page, on the other hand, and I'll experience writer's block and start crossing all the other tasks off my to-do list.
 
@@ -26,7 +26,7 @@ I admire this ability, but it's not something I possess. My happy place is when 
 
 (_or delete, deleting code is always fun_)
 
-### Tooling
+## Tooling
 
 Something to improve is what LLMs can provide. I use [ChatGPT](https://chatgpt.com), but imagine other models and tools would work just as well. ChatGPT provides me with an instant first draft that I can edit. I won't publish that draft - honestly, not even close - but it gives me something to refine, and refining is much easier for me.
 
@@ -40,7 +40,7 @@ Editing these drafts provides me with a very similar experience to refactoring c
 
 When I'm happy with the text, I also use ChatGPT as a feedback generator. I input my text and ask for feedback. Some of the feedback is very helpful (e.g., noting that a specific paragraph lacks personal details/story), and it forces me to make further edits.
 
-### Example
+## Example
 
 As an example, I'll share what I used to craft my most recent blog post on [Mortality](mortality) (click the link to view the blog post itself). Here's the prompt I used:
 
@@ -59,7 +59,7 @@ Yet, there are also very significant differences. The initial draft is only 550 
 
 (_I can't imagine myself saying "the way the rules were always human-sized"_)
 
-### Wiring
+## Wiring
 
 This editor-over-inventor bias is likely connected to [my borderline-autistic tendencies](/am-i-autistic). I prefer structure, am comfortable with routines, and enjoy loading a system into my head and probing it for errors. It feels like the same wiring: debugging suits me, editing suits me, and inventing from nothing suits me less so. The trick is to accept my strengths and build a workflow that respects my brain chemistry instead of fighting it.
 

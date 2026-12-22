@@ -12,7 +12,7 @@ An organizational structure defines how work is done, information flows, and dec
 
 A lot of factors can affect decision-making speed and quality within a company. This blog post doesn't try to name all of them. Instead, I focus on a specific one - organizational structure.
 
-### speed vs. cohesion
+## speed vs. cohesion
 
 Let's start with an example to grasp the potential trade-offs when defining structure. Imagine a small company of ten people. Now, consider two extreme alternatives:
 
@@ -28,7 +28,7 @@ Cohesion defines how unified a team or a company acts. Are the decisions made si
 
 Cohesion/integrity and speed of decision-making are the fundamental trade-offs when deciding on organizational structure. Let's go through a more realistic example to weigh this trade-off.
 
-### Writers
+## Writers
 
 Imagine a team of writers. We need to decide where in the organizational structure to put this team of writers. Here are the options:
 
@@ -58,7 +58,7 @@ As the third example shows, these options can be further augmented to increase o
 
 Organizational structure is the focus of this blog post but is not the end-all-be-all. Other tactics could improve cohesion with a minor sacrifice of decision-making speed, like good onboarding and having a writing style guide. And again, none of the options are inadequate. They purely depend on what's imperative for your company.
 
-### Cross-functional
+## Cross-functional
 
 In the world of software engineering, cross-functional teams are now the most common way to structure teams. These teams work together towards a set of business objectives and have all the necessary functional personnel (software engineers, product managers, designers, etc.) to achieve those objectives.
 
@@ -68,7 +68,7 @@ Imagine a functional organization - a team of software of engineers, a team of d
 
 Of course, there are exceptions. Apple is the first one that jumps to my mind. From what is visible from outside about the secretive company and is occasionally [discussed in articles](//hbr.org/2020/11/how-apple-is-organized-for-innovation), Apple is organized around functions. Through their products, we can see how strongly they value functional cohesion.
 
-### Trade-offs
+## Trade-offs
 
 As I mentioned a couple of times in this post, there is no perfect organizational structure. Apple and Amazon structure their teams in entirely different ways, yet both companies are very successful. Both of these companies found what worked best for their businesses.
 

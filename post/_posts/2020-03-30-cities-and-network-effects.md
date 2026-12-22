@@ -14,7 +14,7 @@ Ben Thompson has a bunch of great articles about network effects, for example - 
 
 One of the best metrics to measure whether a platform takes advantage of network effects is the ratio of Lifetime Value (LTV) and Customer Acquisition Cost (CAC). LTV is an estimate of the average value a user will create throughout the whole time they're going to use the platform. CAC - how much it costs on average to acquire each new user. If a platform takes advantage of network effects, LTV/CAC ratio should increase.
 
-### Cities
+## Cities
 
 To understand network effects in cities, let's start with finding a metric. It would be simpler if we could measure LTV for a city. Alas, in a world with distributed companies, that's quite difficult.
 
@@ -26,7 +26,7 @@ Luckily, I found that there's a bunch of research on this topic. I've examined s
 
 > every additional 100 000 inhabitants in the local labour market raises individual hourly wages by 0.12 per cent. Moreover, a doubling of the human capital density in a metropolitan area results in approximately a 2 per cent increase in average individual hourly wages.
 
-### Specialization
+## Specialization
 
 The next question that came to me: does city specialization strengthen network effects in a city? Logically, it should. There are immediate examples that come to mind. Inflation-adjusted income in San Francisco, which specializes in tech, grew 20% in the last 15 years. While there are other tech cities, salaries in San Francisco are exceptionally high.
 
@@ -34,7 +34,7 @@ More people in an area skilled or knowledgeable on a single topic means better k
 
 There's some research on this topic: [Urban Specialization in the World-System][special]. It supports my hunch that city specialization means good things for a city. But there are too few research papers for me to feel fully confident.
 
-### Negative
+## Negative
 
 Negative network effects also exist. The current COVID-19 pandemic is excellent, and at the same time, a harrowing example of how cities create adverse network effects. If you live in a city, you're more likely to get the virus. More people in a single location means more traffic and worse air quality. The inability of the already-mentioned San Francisco to invest in housing is another example and drove a well-known [housing shortage][shortage]. More people in a single location is not all good. Investments in the right infrastructure are required to keep the negative effects at bay.
 
@@ -42,7 +42,7 @@ People can also become stuck in a city due to a moat created by network effects.
 
 It's similar to how technology platforms create defensible and enduring moats. There might potentially be better search products than Google out there. But Google takes advantage of more people searching to create the best search results. To give another search product the best chance to compete, a lot of us would have to leave Google to allow another product to strengthens its network effects. We'll be trapped in Google's city longer than we'll need to be.
 
-### Lithuania
+## Lithuania
 
 Knowing all this, what could we do?
 

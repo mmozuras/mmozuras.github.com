@@ -4,7 +4,7 @@ layout: default
 <article class="story">
   <header class="story-header">
     {% if page.background %}
-      <img class="cover" src="/assets/images/{{ page.background }}.jpg" alt="">
+      {% include cover.html class="cover" %}
     {% endif %}
     <div class="headline">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
