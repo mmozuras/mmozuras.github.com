@@ -28,7 +28,13 @@ My thinking on this is somewhat influenced by Andy Grove's _High Output Manageme
 
 In other words, one of the ways I can make good use of an hour of my time is by helping a whole team make better use of theirs. That's good leverage.
 
-When figuring out what to spend my time on, I start with what I'm accountable for. I believe this applies to any manager. An Engineering Manager at Vinted is accountable for the delivery of their team. I'm accountable for the delivery of the whole of Engineering.
+When figuring out what to spend my time on, I start with what I'm accountable for. Come to think of it, that's how I approach pretty much any role in the organisation, whether on my team or elsewhere. What is the person in that role accountable for?
+
+I try to answer that question as simply as possible. For example, an Engineering Manager at Vinted is accountable for the delivery of their team. As CTO, I'm accountable for the delivery of the whole of Engineering.
+
+In my experience, the simpler the answer, the easier it is for everyone to be clear about what to expect from the person in that role.
+
+Somewhat ironically, I sometimes struggle with writing role descriptions for members of my team. Having defined what the person is accountable for, I have a hard time figuring out what else to write. In my head, I've just described the role.
 
 Given what's happening in Engineering in any particular week, I try to spend my time on whatever I think will have the biggest impact on our ability to deliver.
 
