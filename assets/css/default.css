@@ -83,7 +83,7 @@ nav a[aria-current], nav a:hover, .colophon a:hover {
 .panorama, .story .cover {
   display: block;
   width: 100%;
-  height: clamp(10rem, 18vw, 17rem);
+  max-height: min(40vw, 35vh);
   object-fit: cover;
   object-position: 50% 52%;
 }
