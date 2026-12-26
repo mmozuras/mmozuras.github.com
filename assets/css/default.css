@@ -80,7 +80,7 @@ nav a[aria-current], nav a:hover, .colophon a:hover {
   text-underline-offset: .45em;
 }
 
-.panorama, .story .cover {
+.story .cover {
   display: block;
   width: 100%;
   max-height: min(40vw, 35vh);
